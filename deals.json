@@ -1,52 +1,22 @@
 {
-  "generated_at": "2026-11-29T22:36:35.754270+00:00",
+  "generated_at": "2026-11-30T04:04:41.172103+00:00",
   "deal_count": 38,
   "brands_scanned": 49,
   "deals": [
     {
-      "id": "9d33d72e9088",
-      "brand": "Outdoor Research",
-      "category": "outerwear",
-      "deal_type": "clearance",
-      "description": "Up to 60% off \u2014 Men's Foray 3L Rain Jacket, Women's Aspire 3L Rain Jacket + 86 more",
-      "discount": "Up to 60% off",
-      "code": null,
-      "url": "https://www.outdoorresearch.com/collections/sale",
-      "source_url": "https://www.outdoorresearch.com/collections/sale/products.json?limit=250",
-      "hot": true,
-      "pulse": true,
-      "first_seen": "2026-11-29T22:36:22.575118+00:00",
-      "last_seen": "2026-11-29T22:36:22.575118+00:00"
-    },
-    {
-      "id": "e2f28896f7e4",
-      "brand": "Smith Optics",
-      "category": "goggles",
-      "deal_type": "clearance",
-      "description": "Up to 40% Off + Free Gift* Ends in",
-      "discount": "40% off",
-      "code": null,
-      "url": "https://www.smithoptics.com/en-us/sale/",
-      "source_url": "https://www.smithoptics.com/en-us/sale/",
-      "hot": true,
-      "pulse": true,
-      "first_seen": "2026-11-29T22:36:30.165057+00:00",
-      "last_seen": "2026-11-29T22:36:30.165057+00:00"
-    },
-    {
-      "id": "96271c00f036",
+      "id": "9929dd0776eb",
       "brand": "Mons Royale",
       "category": "accessories",
       "deal_type": "active",
-      "description": "Sale \u2014 Quad Merino Fleece Pullover - Skyline | Women's Sweater, Mtn Pixel Merino Pom Pom Beanie - Black / White | Unisex Beanie...",
+      "description": "Sale \u2014 Inversion Merino Crew - Light Grey Heather | Men's Sweater, Yonder Merino Organic Cotton Long Sleeve - Vintage White | M...",
       "discount": "Sale",
       "code": null,
       "url": "https://www.monsroyale.com/collections/sale",
       "source_url": "https://www.monsroyale.com/collections/sale/products.json?limit=250",
       "hot": false,
       "pulse": true,
-      "first_seen": "2026-11-29T22:36:23.152844+00:00",
-      "last_seen": "2026-11-29T22:36:23.152844+00:00"
+      "first_seen": "2026-11-30T04:04:27.204146+00:00",
+      "last_seen": "2026-11-30T04:04:27.204146+00:00"
     },
     {
       "id": "bfd3f418967f",
@@ -61,7 +31,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:14.027228+00:00",
-      "last_seen": "2026-11-29T22:29:58.026944+00:00"
+      "last_seen": "2026-11-30T03:58:00.891659+00:00"
     },
     {
       "id": "dcaa956866c1",
@@ -76,7 +46,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:08.597028+00:00",
-      "last_seen": "2026-11-29T22:28:55.015447+00:00"
+      "last_seen": "2026-11-30T03:56:57.846146+00:00"
     },
     {
       "id": "1ffb7e64f171",
@@ -91,7 +61,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:46.738483+00:00",
-      "last_seen": "2026-11-29T22:30:29.494072+00:00"
+      "last_seen": "2026-11-30T03:58:32.295821+00:00"
     },
     {
       "id": "fec0c19b045a",
@@ -106,7 +76,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:12.944299+00:00",
-      "last_seen": "2026-11-29T22:32:51.136567+00:00"
+      "last_seen": "2026-11-30T04:00:53.989361+00:00"
     },
     {
       "id": "ee5f7fa2a022",
@@ -121,7 +91,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-11-28T18:04:46.176519+00:00",
-      "last_seen": "2026-11-29T22:36:33.638813+00:00"
+      "last_seen": "2026-11-30T04:04:38.778023+00:00"
     },
     {
       "id": "cb5a2235cc0d",
@@ -136,7 +106,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:29.148883+00:00",
-      "last_seen": "2026-11-29T22:33:06.897567+00:00"
+      "last_seen": "2026-11-30T04:01:09.730023+00:00"
     },
     {
       "id": "92006d929c51",
@@ -151,7 +121,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-11-28T01:15:05.520909+00:00",
-      "last_seen": "2026-11-29T22:36:19.155221+00:00"
+      "last_seen": "2026-11-30T04:04:22.227905+00:00"
     },
     {
       "id": "4b1a954b21f4",
@@ -166,7 +136,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:18.302024+00:00",
-      "last_seen": "2026-11-29T22:32:03.853150+00:00"
+      "last_seen": "2026-11-30T04:00:06.632328+00:00"
     },
     {
       "id": "99b45387b311",
@@ -181,7 +151,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:30.143770+00:00",
-      "last_seen": "2026-11-29T22:31:16.657141+00:00"
+      "last_seen": "2026-11-30T03:59:19.490757+00:00"
     },
     {
       "id": "39f3beddde93",
@@ -196,7 +166,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:46.236647+00:00",
-      "last_seen": "2026-11-29T22:31:32.406955+00:00"
+      "last_seen": "2026-11-30T03:59:35.226628+00:00"
     },
     {
       "id": "3d7acab28a86",
@@ -211,7 +181,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:02.292592+00:00",
-      "last_seen": "2026-11-29T22:31:48.143320+00:00"
+      "last_seen": "2026-11-30T03:59:50.935677+00:00"
     },
     {
       "id": "e1c37fd7688c",
@@ -226,7 +196,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:25.288835+00:00",
-      "last_seen": "2026-11-29T22:34:58.296353+00:00"
+      "last_seen": "2026-11-30T04:03:01.410206+00:00"
     },
     {
       "id": "a3e321490a7d",
@@ -241,7 +211,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:41.123886+00:00",
-      "last_seen": "2026-11-29T22:29:26.468854+00:00"
+      "last_seen": "2026-11-30T03:57:29.375868+00:00"
     },
     {
       "id": "32c0577ba7b0",
@@ -256,7 +226,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:17.434647+00:00",
-      "last_seen": "2026-11-29T22:33:53.896081+00:00"
+      "last_seen": "2026-11-30T04:01:56.966789+00:00"
     },
     {
       "id": "fe56f525dbf7",
@@ -271,7 +241,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:30.261442+00:00",
-      "last_seen": "2026-11-29T22:30:13.779706+00:00"
+      "last_seen": "2026-11-30T03:58:16.584403+00:00"
     },
     {
       "id": "3a28943eac43",
@@ -286,7 +256,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:41.583440+00:00",
-      "last_seen": "2026-11-29T22:35:13.984410+00:00"
+      "last_seen": "2026-11-30T04:03:17.144308+00:00"
     },
     {
       "id": "3f593271fb4b",
@@ -301,7 +271,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-06T05:10:11.780080+00:00",
-      "last_seen": "2026-11-29T22:35:29.858449+00:00"
+      "last_seen": "2026-11-30T04:03:32.951704+00:00"
     },
     {
       "id": "c6a2c2aef1af",
@@ -316,7 +286,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:14.744843+00:00",
-      "last_seen": "2026-11-29T22:35:45.556253+00:00"
+      "last_seen": "2026-11-30T04:03:48.746699+00:00"
     },
     {
       "id": "e9895f4d7976",
@@ -331,7 +301,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:44:58.116829+00:00",
-      "last_seen": "2026-11-29T22:30:45.191144+00:00"
+      "last_seen": "2026-11-30T03:58:48.030371+00:00"
     },
     {
       "id": "518fdda94d62",
@@ -346,7 +316,22 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:31.615528+00:00",
-      "last_seen": "2026-11-29T22:36:01.576097+00:00"
+      "last_seen": "2026-11-30T04:04:04.680315+00:00"
+    },
+    {
+      "id": "9d33d72e9088",
+      "brand": "Outdoor Research",
+      "category": "outerwear",
+      "deal_type": "clearance",
+      "description": "Up to 60% off \u2014 Men's Foray 3L Rain Jacket, Women's Aspire 3L Rain Jacket + 86 more",
+      "discount": "Up to 60% off",
+      "code": null,
+      "url": "https://www.outdoorresearch.com/collections/sale",
+      "source_url": "https://www.outdoorresearch.com/collections/sale/products.json?limit=250",
+      "hot": true,
+      "pulse": false,
+      "first_seen": "2026-11-29T22:36:22.575118+00:00",
+      "last_seen": "2026-11-30T04:04:26.394224+00:00"
     },
     {
       "id": "b0151e4540ba",
@@ -361,7 +346,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:51.115151+00:00",
-      "last_seen": "2026-11-29T22:34:26.095345+00:00"
+      "last_seen": "2026-11-30T04:02:29.166806+00:00"
     },
     {
       "id": "810cc31ce1ec",
@@ -376,7 +361,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:24.950717+00:00",
-      "last_seen": "2026-11-29T22:29:10.715847+00:00"
+      "last_seen": "2026-11-30T03:57:13.573682+00:00"
     },
     {
       "id": "c9b16f900293",
@@ -391,7 +376,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:57.708213+00:00",
-      "last_seen": "2026-11-29T22:29:42.228184+00:00"
+      "last_seen": "2026-11-30T03:57:45.102593+00:00"
     },
     {
       "id": "da6203343c51",
@@ -406,7 +391,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:33.712547+00:00",
-      "last_seen": "2026-11-29T22:34:09.730920+00:00"
+      "last_seen": "2026-11-30T04:02:12.824855+00:00"
     },
     {
       "id": "f073230a6362",
@@ -421,7 +406,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-31T13:23:04.695823+00:00",
-      "last_seen": "2026-11-29T22:32:19.597447+00:00"
+      "last_seen": "2026-11-30T04:00:22.329790+00:00"
     },
     {
       "id": "86575678699c",
@@ -436,7 +421,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-11-25T23:04:20.354667+00:00",
-      "last_seen": "2026-11-29T22:36:24.176247+00:00"
+      "last_seen": "2026-11-30T04:04:28.198597+00:00"
     },
     {
       "id": "2618feb52e08",
@@ -451,7 +436,22 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:48.391357+00:00",
-      "last_seen": "2026-11-29T22:36:17.546016+00:00"
+      "last_seen": "2026-11-30T04:04:20.568873+00:00"
+    },
+    {
+      "id": "e2f28896f7e4",
+      "brand": "Smith Optics",
+      "category": "goggles",
+      "deal_type": "clearance",
+      "description": "Up to 40% Off + Free Gift* Ends in",
+      "discount": "40% off",
+      "code": null,
+      "url": "https://www.smithoptics.com/en-us/sale/",
+      "source_url": "https://www.smithoptics.com/en-us/sale/",
+      "hot": true,
+      "pulse": false,
+      "first_seen": "2026-11-29T22:36:30.165057+00:00",
+      "last_seen": "2026-11-30T04:04:35.061655+00:00"
     },
     {
       "id": "aaeae822d5a7",
@@ -466,7 +466,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-12T18:43:29.890489+00:00",
-      "last_seen": "2026-11-29T22:34:42.148294+00:00"
+      "last_seen": "2026-11-30T04:02:45.263172+00:00"
     },
     {
       "id": "3a36eecc06f3",
@@ -481,7 +481,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:01.101139+00:00",
-      "last_seen": "2026-11-29T22:33:38.255079+00:00"
+      "last_seen": "2026-11-30T04:01:41.195602+00:00"
     },
     {
       "id": "f7b1e198cbf8",
@@ -496,7 +496,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-09T10:08:13.311855+00:00",
-      "last_seen": "2026-11-29T22:31:00.936536+00:00"
+      "last_seen": "2026-11-30T03:59:03.763833+00:00"
     },
     {
       "id": "5f2c2bd0863c",
@@ -511,7 +511,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-03-26T14:44:37.132967+00:00",
-      "last_seen": "2026-11-29T22:36:28.729325+00:00"
+      "last_seen": "2026-11-30T04:04:33.760486+00:00"
     },
     {
       "id": "618c64b215e6",
@@ -526,7 +526,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-06-25T09:27:46.420200+00:00",
-      "last_seen": "2026-11-29T22:36:21.809605+00:00"
+      "last_seen": "2026-11-30T04:04:25.663199+00:00"
     },
     {
       "id": "42c40c4f9ec1",
@@ -541,7 +541,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-26T14:51:12.449889+00:00",
-      "last_seen": "2026-11-29T22:36:18.036056+00:00"
+      "last_seen": "2026-11-30T04:04:21.088272+00:00"
     },
     {
       "id": "afe17df9ca9d",
@@ -556,7 +556,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-27T17:22:14.784377+00:00",
-      "last_seen": "2026-11-29T22:36:18.578084+00:00"
+      "last_seen": "2026-11-30T04:04:21.621140+00:00"
     },
     {
       "id": "aa4657c80004",
@@ -571,7 +571,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-07-09T23:17:59.038363+00:00",
-      "last_seen": "2026-11-29T22:36:27.726926+00:00"
+      "last_seen": "2026-11-30T04:04:32.473426+00:00"
     }
   ]
 }
