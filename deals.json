@@ -1,52 +1,37 @@
 {
-  "generated_at": "2026-11-30T15:08:57.849714+00:00",
+  "generated_at": "2026-12-01T06:34:20.200477+00:00",
   "deal_count": 38,
   "brands_scanned": 49,
   "deals": [
     {
-      "id": "d473ba6318d8",
+      "id": "86facc3ed86c",
       "brand": "Outdoor Research",
       "category": "outerwear",
       "deal_type": "clearance",
-      "description": "Up to 60% off \u2014 Men's Foray 3L Rain Jacket, Women's Aspire 3L Rain Jacket + 125 more",
+      "description": "Up to 60% off \u2014 Men's Foray 3L Rain Jacket, Women's Aspire 3L Rain Jacket + 126 more",
       "discount": "Up to 60% off",
       "code": null,
       "url": "https://www.outdoorresearch.com/collections/sale",
       "source_url": "https://www.outdoorresearch.com/collections/sale/products.json?limit=250",
       "hot": true,
       "pulse": true,
-      "first_seen": "2026-11-30T15:08:44.254705+00:00",
-      "last_seen": "2026-11-30T15:08:44.254705+00:00"
+      "first_seen": "2026-12-01T06:34:04.384423+00:00",
+      "last_seen": "2026-12-01T06:34:04.384423+00:00"
     },
     {
-      "id": "9a8d835774a2",
-      "brand": "Jones Snowboards",
-      "category": "snowboard",
-      "deal_type": "active",
-      "description": "Sale \u2014 Men's Flagship Snowboard 2025, Men\u2019s Shastarama Recycled Hoodie 2026 + 3 more",
-      "discount": "Sale",
-      "code": null,
-      "url": "https://www.jonessnowboards.com/collections/sale",
-      "source_url": "https://www.jonessnowboards.com/collections/sale/products.json?limit=250",
-      "hot": false,
-      "pulse": true,
-      "first_seen": "2026-11-30T15:08:38.658028+00:00",
-      "last_seen": "2026-11-30T15:08:38.658028+00:00"
-    },
-    {
-      "id": "26065d62dc58",
+      "id": "5a27723c6150",
       "brand": "Mons Royale",
       "category": "accessories",
       "deal_type": "active",
-      "description": "Sale \u2014 Yonder Merino Organic Cotton Long Sleeve - Mocha | Men's Long Sleeve Top, Inversion Merino Crew - Black | Men's Sweater ...",
+      "description": "Sale \u2014 Bella Merino Tank - Rock Leopard / Black | Women's Tank, Icon Merino Classic T-Shirt - Canyon Rose | Women's T-Shirt + 3...",
       "discount": "Sale",
       "code": null,
       "url": "https://www.monsroyale.com/collections/sale",
       "source_url": "https://www.monsroyale.com/collections/sale/products.json?limit=250",
       "hot": false,
       "pulse": true,
-      "first_seen": "2026-11-30T15:08:44.886322+00:00",
-      "last_seen": "2026-11-30T15:08:44.886322+00:00"
+      "first_seen": "2026-12-01T06:34:05.232308+00:00",
+      "last_seen": "2026-12-01T06:34:05.232308+00:00"
     },
     {
       "id": "bfd3f418967f",
@@ -61,7 +46,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:14.027228+00:00",
-      "last_seen": "2026-11-30T15:02:18.873456+00:00"
+      "last_seen": "2026-12-01T06:27:36.352541+00:00"
     },
     {
       "id": "dcaa956866c1",
@@ -76,7 +61,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:08.597028+00:00",
-      "last_seen": "2026-11-30T15:01:15.742154+00:00"
+      "last_seen": "2026-12-01T06:26:32.925102+00:00"
     },
     {
       "id": "1ffb7e64f171",
@@ -91,7 +76,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:46.738483+00:00",
-      "last_seen": "2026-11-30T15:02:50.323086+00:00"
+      "last_seen": "2026-12-01T06:28:07.949517+00:00"
     },
     {
       "id": "fec0c19b045a",
@@ -106,7 +91,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:12.944299+00:00",
-      "last_seen": "2026-11-30T15:05:11.812501+00:00"
+      "last_seen": "2026-12-01T06:30:30.502896+00:00"
     },
     {
       "id": "ee5f7fa2a022",
@@ -121,7 +106,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-11-28T18:04:46.176519+00:00",
-      "last_seen": "2026-11-30T15:08:55.641322+00:00"
+      "last_seen": "2026-12-01T06:34:17.551020+00:00"
     },
     {
       "id": "cb5a2235cc0d",
@@ -136,14 +121,14 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:29.148883+00:00",
-      "last_seen": "2026-11-30T15:05:27.463894+00:00"
+      "last_seen": "2026-12-01T06:30:46.365619+00:00"
     },
     {
       "id": "92006d929c51",
       "brand": "Dakine",
       "category": "accessories",
       "deal_type": "clearance",
-      "description": "Up to 50% off \u2014 Daylight DLX Surfboard Bag Thruster X Mayhem - Mayhem Black, Heli Pro Backpack 24L - Spice + 164 more",
+      "description": "Up to 50% off \u2014 Daylight DLX Surfboard Bag Thruster X Mayhem - Mayhem Black, Heli Pro Backpack 24L - Spice + 161 more",
       "discount": "Up to 50% off",
       "code": null,
       "url": "https://www.dakine.com/collections/sale",
@@ -151,7 +136,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-11-28T01:15:05.520909+00:00",
-      "last_seen": "2026-11-30T15:08:39.751656+00:00"
+      "last_seen": "2026-12-01T06:33:59.885203+00:00"
     },
     {
       "id": "4b1a954b21f4",
@@ -166,7 +151,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:18.302024+00:00",
-      "last_seen": "2026-11-30T15:04:24.525676+00:00"
+      "last_seen": "2026-12-01T06:29:42.814760+00:00"
     },
     {
       "id": "99b45387b311",
@@ -181,7 +166,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:30.143770+00:00",
-      "last_seen": "2026-11-30T15:03:37.409620+00:00"
+      "last_seen": "2026-12-01T06:28:55.278182+00:00"
     },
     {
       "id": "39f3beddde93",
@@ -196,7 +181,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:46.236647+00:00",
-      "last_seen": "2026-11-30T15:03:53.132063+00:00"
+      "last_seen": "2026-12-01T06:29:11.131427+00:00"
     },
     {
       "id": "3d7acab28a86",
@@ -211,7 +196,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:02.292592+00:00",
-      "last_seen": "2026-11-30T15:04:08.829892+00:00"
+      "last_seen": "2026-12-01T06:29:27.005188+00:00"
     },
     {
       "id": "e1c37fd7688c",
@@ -226,7 +211,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:25.288835+00:00",
-      "last_seen": "2026-11-30T15:07:18.801121+00:00"
+      "last_seen": "2026-12-01T06:32:38.187632+00:00"
     },
     {
       "id": "a3e321490a7d",
@@ -241,7 +226,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:41.123886+00:00",
-      "last_seen": "2026-11-30T15:01:47.224492+00:00"
+      "last_seen": "2026-12-01T06:27:04.599968+00:00"
     },
     {
       "id": "32c0577ba7b0",
@@ -256,7 +241,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:17.434647+00:00",
-      "last_seen": "2026-11-30T15:06:14.459265+00:00"
+      "last_seen": "2026-12-01T06:31:33.727123+00:00"
     },
     {
       "id": "fe56f525dbf7",
@@ -271,7 +256,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:30.261442+00:00",
-      "last_seen": "2026-11-30T15:02:34.614989+00:00"
+      "last_seen": "2026-12-01T06:27:52.116403+00:00"
     },
     {
       "id": "3a28943eac43",
@@ -286,7 +271,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:41.583440+00:00",
-      "last_seen": "2026-11-30T15:07:34.482963+00:00"
+      "last_seen": "2026-12-01T06:32:53.940556+00:00"
     },
     {
       "id": "3f593271fb4b",
@@ -301,7 +286,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-06T05:10:11.780080+00:00",
-      "last_seen": "2026-11-30T15:07:50.290709+00:00"
+      "last_seen": "2026-12-01T06:33:09.829773+00:00"
     },
     {
       "id": "c6a2c2aef1af",
@@ -316,7 +301,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:14.744843+00:00",
-      "last_seen": "2026-11-30T15:08:06.195279+00:00"
+      "last_seen": "2026-12-01T06:33:25.906233+00:00"
     },
     {
       "id": "e9895f4d7976",
@@ -331,7 +316,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:44:58.116829+00:00",
-      "last_seen": "2026-11-30T15:03:06.003405+00:00"
+      "last_seen": "2026-12-01T06:28:23.702147+00:00"
     },
     {
       "id": "518fdda94d62",
@@ -346,7 +331,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:31.615528+00:00",
-      "last_seen": "2026-11-30T15:08:22.170011+00:00"
+      "last_seen": "2026-12-01T06:33:41.951248+00:00"
     },
     {
       "id": "b0151e4540ba",
@@ -361,7 +346,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:51.115151+00:00",
-      "last_seen": "2026-11-30T15:06:46.647425+00:00"
+      "last_seen": "2026-12-01T06:32:05.857378+00:00"
     },
     {
       "id": "810cc31ce1ec",
@@ -376,7 +361,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:24.950717+00:00",
-      "last_seen": "2026-11-30T15:01:31.447398+00:00"
+      "last_seen": "2026-12-01T06:26:48.730172+00:00"
     },
     {
       "id": "c9b16f900293",
@@ -391,7 +376,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:57.708213+00:00",
-      "last_seen": "2026-11-30T15:02:03.045631+00:00"
+      "last_seen": "2026-12-01T06:27:20.440254+00:00"
     },
     {
       "id": "da6203343c51",
@@ -406,7 +391,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:33.712547+00:00",
-      "last_seen": "2026-11-30T15:06:30.271794+00:00"
+      "last_seen": "2026-12-01T06:31:49.542180+00:00"
     },
     {
       "id": "f073230a6362",
@@ -421,14 +406,14 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-31T13:23:04.695823+00:00",
-      "last_seen": "2026-11-30T15:04:40.302115+00:00"
+      "last_seen": "2026-12-01T06:29:58.636000+00:00"
     },
     {
       "id": "86575678699c",
       "brand": "Smartwool",
       "category": "accessories",
       "deal_type": "clearance",
-      "description": "Up to 54% off \u2014 Women's Classic Thermal Merino Base Layer Crew, Women's Everyday Margarita Crew Socks + 99 more",
+      "description": "Up to 54% off \u2014 Women's Classic Thermal Merino Base Layer Crew, Women's Everyday Margarita Crew Socks + 93 more",
       "discount": "Up to 54% off",
       "code": null,
       "url": "https://www.smartwool.com/collections/sale",
@@ -436,7 +421,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-11-25T23:04:20.354667+00:00",
-      "last_seen": "2026-11-30T15:08:45.904695+00:00"
+      "last_seen": "2026-12-01T06:34:06.253992+00:00"
     },
     {
       "id": "2618feb52e08",
@@ -451,7 +436,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:48.391357+00:00",
-      "last_seen": "2026-11-30T15:08:38.106543+00:00"
+      "last_seen": "2026-12-01T06:33:57.998906+00:00"
     },
     {
       "id": "e2f28896f7e4",
@@ -466,7 +451,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-11-29T22:36:30.165057+00:00",
-      "last_seen": "2026-11-30T15:08:52.168660+00:00"
+      "last_seen": "2026-12-01T06:34:13.573673+00:00"
     },
     {
       "id": "aaeae822d5a7",
@@ -481,7 +466,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-12T18:43:29.890489+00:00",
-      "last_seen": "2026-11-30T15:07:02.709449+00:00"
+      "last_seen": "2026-12-01T06:32:21.976455+00:00"
     },
     {
       "id": "3a36eecc06f3",
@@ -496,7 +481,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:01.101139+00:00",
-      "last_seen": "2026-11-30T15:05:58.768653+00:00"
+      "last_seen": "2026-12-01T06:31:17.831353+00:00"
     },
     {
       "id": "f7b1e198cbf8",
@@ -511,7 +496,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-09T10:08:13.311855+00:00",
-      "last_seen": "2026-11-30T15:03:21.691885+00:00"
+      "last_seen": "2026-12-01T06:28:39.512996+00:00"
     },
     {
       "id": "5f2c2bd0863c",
@@ -526,7 +511,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-03-26T14:44:37.132967+00:00",
-      "last_seen": "2026-11-30T15:08:51.069790+00:00"
+      "last_seen": "2026-12-01T06:34:12.156915+00:00"
     },
     {
       "id": "618c64b215e6",
@@ -541,7 +526,22 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-06-25T09:27:46.420200+00:00",
-      "last_seen": "2026-11-30T15:08:43.417566+00:00"
+      "last_seen": "2026-12-01T06:34:03.498637+00:00"
+    },
+    {
+      "id": "9a8d835774a2",
+      "brand": "Jones Snowboards",
+      "category": "snowboard",
+      "deal_type": "active",
+      "description": "Sale \u2014 Men's Flagship Snowboard 2025, Men\u2019s Shastarama Recycled Hoodie 2026 + 3 more",
+      "discount": "Sale",
+      "code": null,
+      "url": "https://www.jonessnowboards.com/collections/sale",
+      "source_url": "https://www.jonessnowboards.com/collections/sale/products.json?limit=250",
+      "hot": false,
+      "pulse": false,
+      "first_seen": "2026-11-30T15:08:38.658028+00:00",
+      "last_seen": "2026-12-01T06:33:58.593873+00:00"
     },
     {
       "id": "afe17df9ca9d",
@@ -556,7 +556,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-27T17:22:14.784377+00:00",
-      "last_seen": "2026-11-30T15:08:39.164446+00:00"
+      "last_seen": "2026-12-01T06:33:59.218103+00:00"
     },
     {
       "id": "aa4657c80004",
@@ -571,7 +571,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-07-09T23:17:59.038363+00:00",
-      "last_seen": "2026-11-30T15:08:49.876729+00:00"
+      "last_seen": "2026-12-01T06:34:10.772430+00:00"
     }
   ]
 }
