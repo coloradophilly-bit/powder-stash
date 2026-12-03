@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-02T04:06:42.695477+00:00",
-  "deal_count": 38,
+  "generated_at": "2026-12-03T03:46:36.602613+00:00",
+  "deal_count": 37,
   "brands_scanned": 49,
   "deals": [
     {
-      "id": "b5695ea7c2fc",
+      "id": "4ef9b8b98600",
+      "brand": "Burton Direct",
+      "category": "snowboard",
+      "deal_type": "clearance",
+      "description": "Burton Outlet, Sale & Clearance Gear",
+      "discount": "50% off",
+      "code": null,
+      "url": "https://www.burton.com/us/en/c/sale-gear",
+      "source_url": "https://www.burton.com/us/en/c/sale-gear",
+      "hot": true,
+      "pulse": true,
+      "first_seen": "2026-12-03T03:46:34.110763+00:00",
+      "last_seen": "2026-12-03T03:46:34.110763+00:00"
+    },
+    {
+      "id": "9d33d72e9088",
       "brand": "Outdoor Research",
       "category": "outerwear",
       "deal_type": "clearance",
-      "description": "Up to 60% off \u2014 Men's Foray 3L Rain Jacket, Women's Aspire 3L Rain Jacket + 87 more",
+      "description": "Up to 60% off \u2014 Men's Foray 3L Rain Jacket, Women's Aspire 3L Rain Jacket + 86 more",
       "discount": "Up to 60% off",
       "code": null,
       "url": "https://www.outdoorresearch.com/collections/sale",
       "source_url": "https://www.outdoorresearch.com/collections/sale/products.json?limit=250",
       "hot": true,
       "pulse": true,
-      "first_seen": "2026-12-02T04:06:27.763529+00:00",
-      "last_seen": "2026-12-02T04:06:27.763529+00:00"
+      "first_seen": "2026-12-03T03:46:20.953814+00:00",
+      "last_seen": "2026-12-03T03:46:20.953814+00:00"
     },
     {
-      "id": "3c6f8b85611d",
-      "brand": "Smith Optics",
-      "category": "goggles",
-      "deal_type": "clearance",
-      "description": "On sale now \u2014 lower than your ExpertVoice discount.",
-      "discount": "40% off",
-      "code": null,
-      "url": "https://www.smithoptics.com/en-us/sale/",
-      "source_url": "https://www.smithoptics.com/en-us/sale/",
-      "hot": true,
-      "pulse": true,
-      "first_seen": "2026-12-02T04:06:36.338234+00:00",
-      "last_seen": "2026-12-02T04:06:36.338234+00:00"
-    },
-    {
-      "id": "2095ae0c895f",
+      "id": "f06540254001",
       "brand": "Mons Royale",
       "category": "accessories",
       "deal_type": "active",
-      "description": "Sale \u2014 Escapade Shorts - Dark Olive | Men's Shorts, Yonder Merino Organic Cotton Long Sleeve - Mocha | Women's Long Sleeve Top ...",
+      "description": "Sale \u2014 Breezer Merino Short Sleeve Shirt - Dried Eucalyptus | Women's Shirt, Icon Merino T-Shirt - Dark Olive | Men's T-Shirt +...",
       "discount": "Sale",
       "code": null,
       "url": "https://www.monsroyale.com/collections/sale",
       "source_url": "https://www.monsroyale.com/collections/sale/products.json?limit=250",
       "hot": false,
       "pulse": true,
-      "first_seen": "2026-12-02T04:06:28.506124+00:00",
-      "last_seen": "2026-12-02T04:06:28.506124+00:00"
+      "first_seen": "2026-12-03T03:46:21.695809+00:00",
+      "last_seen": "2026-12-03T03:46:21.695809+00:00"
     },
     {
       "id": "bfd3f418967f",
@@ -61,7 +61,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:14.027228+00:00",
-      "last_seen": "2026-12-02T04:00:01.545858+00:00"
+      "last_seen": "2026-12-03T03:39:50.892477+00:00"
     },
     {
       "id": "dcaa956866c1",
@@ -76,7 +76,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:08.597028+00:00",
-      "last_seen": "2026-12-02T03:58:58.352279+00:00"
+      "last_seen": "2026-12-03T03:38:37.796063+00:00"
     },
     {
       "id": "1ffb7e64f171",
@@ -91,7 +91,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:46.738483+00:00",
-      "last_seen": "2026-12-02T04:00:33.022409+00:00"
+      "last_seen": "2026-12-03T03:40:22.815330+00:00"
     },
     {
       "id": "fec0c19b045a",
@@ -106,22 +106,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:12.944299+00:00",
-      "last_seen": "2026-12-02T04:02:54.932819+00:00"
-    },
-    {
-      "id": "ee5f7fa2a022",
-      "brand": "Burton Direct",
-      "category": "snowboard",
-      "deal_type": "clearance",
-      "description": "Extra 10% Off Past Season Styles",
-      "discount": "50% off",
-      "code": null,
-      "url": "https://www.burton.com/us/en/c/sale-gear",
-      "source_url": "https://www.burton.com/us/en/c/sale-gear",
-      "hot": true,
-      "pulse": false,
-      "first_seen": "2026-11-28T18:04:46.176519+00:00",
-      "last_seen": "2026-12-02T04:06:40.282585+00:00"
+      "last_seen": "2026-12-03T03:42:45.739380+00:00"
     },
     {
       "id": "cb5a2235cc0d",
@@ -136,14 +121,14 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:29.148883+00:00",
-      "last_seen": "2026-12-02T04:03:10.704899+00:00"
+      "last_seen": "2026-12-03T03:43:01.693679+00:00"
     },
     {
       "id": "92006d929c51",
       "brand": "Dakine",
       "category": "accessories",
       "deal_type": "clearance",
-      "description": "Up to 50% off \u2014 Daylight DLX Surfboard Bag Thruster X Mayhem - Mayhem Black, Heli Pro Backpack 24L - Spice + 161 more",
+      "description": "Up to 50% off \u2014 Daylight DLX Surfboard Bag Thruster X Mayhem - Mayhem Black, Heli Pro Backpack 24L - Spice + 157 more",
       "discount": "Up to 50% off",
       "code": null,
       "url": "https://www.dakine.com/collections/sale",
@@ -151,7 +136,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-11-28T01:15:05.520909+00:00",
-      "last_seen": "2026-12-02T04:06:23.500578+00:00"
+      "last_seen": "2026-12-03T03:46:16.371201+00:00"
     },
     {
       "id": "4b1a954b21f4",
@@ -166,7 +151,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:18.302024+00:00",
-      "last_seen": "2026-12-02T04:02:07.444594+00:00"
+      "last_seen": "2026-12-03T03:41:57.994853+00:00"
     },
     {
       "id": "99b45387b311",
@@ -181,7 +166,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:30.143770+00:00",
-      "last_seen": "2026-12-02T04:01:20.278059+00:00"
+      "last_seen": "2026-12-03T03:41:10.492771+00:00"
     },
     {
       "id": "39f3beddde93",
@@ -196,7 +181,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:46.236647+00:00",
-      "last_seen": "2026-12-02T04:01:35.981432+00:00"
+      "last_seen": "2026-12-03T03:41:26.258628+00:00"
     },
     {
       "id": "3d7acab28a86",
@@ -211,7 +196,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:02.292592+00:00",
-      "last_seen": "2026-12-02T04:01:51.681131+00:00"
+      "last_seen": "2026-12-03T03:41:42.162090+00:00"
     },
     {
       "id": "e1c37fd7688c",
@@ -226,7 +211,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:25.288835+00:00",
-      "last_seen": "2026-12-02T04:05:02.501939+00:00"
+      "last_seen": "2026-12-03T03:44:54.465150+00:00"
     },
     {
       "id": "a3e321490a7d",
@@ -241,7 +226,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:41.123886+00:00",
-      "last_seen": "2026-12-02T03:59:29.918162+00:00"
+      "last_seen": "2026-12-03T03:39:09.561662+00:00"
     },
     {
       "id": "32c0577ba7b0",
@@ -256,7 +241,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:17.434647+00:00",
-      "last_seen": "2026-12-02T04:03:57.968912+00:00"
+      "last_seen": "2026-12-03T03:43:49.283104+00:00"
     },
     {
       "id": "fe56f525dbf7",
@@ -271,7 +256,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:30.261442+00:00",
-      "last_seen": "2026-12-02T04:00:17.323016+00:00"
+      "last_seen": "2026-12-03T03:40:06.917484+00:00"
     },
     {
       "id": "3a28943eac43",
@@ -286,7 +271,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:41.583440+00:00",
-      "last_seen": "2026-12-02T04:05:18.198145+00:00"
+      "last_seen": "2026-12-03T03:45:10.269562+00:00"
     },
     {
       "id": "3f593271fb4b",
@@ -301,7 +286,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-06T05:10:11.780080+00:00",
-      "last_seen": "2026-12-02T04:05:34.019361+00:00"
+      "last_seen": "2026-12-03T03:45:26.262680+00:00"
     },
     {
       "id": "c6a2c2aef1af",
@@ -316,7 +301,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:14.744843+00:00",
-      "last_seen": "2026-12-02T04:05:49.745199+00:00"
+      "last_seen": "2026-12-03T03:45:42.311349+00:00"
     },
     {
       "id": "e9895f4d7976",
@@ -331,7 +316,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:44:58.116829+00:00",
-      "last_seen": "2026-12-02T04:00:48.757909+00:00"
+      "last_seen": "2026-12-03T03:40:38.619948+00:00"
     },
     {
       "id": "518fdda94d62",
@@ -346,7 +331,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:31.615528+00:00",
-      "last_seen": "2026-12-02T04:06:05.792226+00:00"
+      "last_seen": "2026-12-03T03:45:58.417987+00:00"
     },
     {
       "id": "b0151e4540ba",
@@ -361,7 +346,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:51.115151+00:00",
-      "last_seen": "2026-12-02T04:04:30.175339+00:00"
+      "last_seen": "2026-12-03T03:44:21.875256+00:00"
     },
     {
       "id": "810cc31ce1ec",
@@ -376,22 +361,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:24.950717+00:00",
-      "last_seen": "2026-12-02T03:59:14.135437+00:00"
-    },
-    {
-      "id": "c9b16f900293",
-      "brand": "Salomon",
-      "category": "ski",
-      "deal_type": "clearance",
-      "description": "Salomon \u2014 Last Chair Sale items at Evo. Up to 60% off.",
-      "discount": "Up to 60% off",
-      "code": null,
-      "url": "https://www.evo.com/shop/sale/ski/salomon",
-      "source_url": "https://www.evo.com/shop/sale/ski/salomon",
-      "hot": true,
-      "pulse": false,
-      "first_seen": "2026-09-24T21:59:57.708213+00:00",
-      "last_seen": "2026-12-02T03:59:45.715530+00:00"
+      "last_seen": "2026-12-03T03:38:53.685262+00:00"
     },
     {
       "id": "da6203343c51",
@@ -406,7 +376,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:33.712547+00:00",
-      "last_seen": "2026-12-02T04:04:13.818971+00:00"
+      "last_seen": "2026-12-03T03:44:05.216388+00:00"
     },
     {
       "id": "f073230a6362",
@@ -421,7 +391,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-31T13:23:04.695823+00:00",
-      "last_seen": "2026-12-02T04:02:23.227535+00:00"
+      "last_seen": "2026-12-03T03:42:13.905659+00:00"
     },
     {
       "id": "86575678699c",
@@ -436,7 +406,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-11-25T23:04:20.354667+00:00",
-      "last_seen": "2026-12-02T04:06:29.480315+00:00"
+      "last_seen": "2026-12-03T03:46:22.639369+00:00"
     },
     {
       "id": "2618feb52e08",
@@ -451,7 +421,22 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:48.391357+00:00",
-      "last_seen": "2026-12-02T04:06:21.710233+00:00"
+      "last_seen": "2026-12-03T03:46:14.476801+00:00"
+    },
+    {
+      "id": "3c6f8b85611d",
+      "brand": "Smith Optics",
+      "category": "goggles",
+      "deal_type": "clearance",
+      "description": "On sale now \u2014 lower than your ExpertVoice discount.",
+      "discount": "40% off",
+      "code": null,
+      "url": "https://www.smithoptics.com/en-us/sale/",
+      "source_url": "https://www.smithoptics.com/en-us/sale/",
+      "hot": true,
+      "pulse": false,
+      "first_seen": "2026-12-02T04:06:36.338234+00:00",
+      "last_seen": "2026-12-03T03:46:30.269872+00:00"
     },
     {
       "id": "aaeae822d5a7",
@@ -466,7 +451,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-12T18:43:29.890489+00:00",
-      "last_seen": "2026-12-02T04:04:46.302452+00:00"
+      "last_seen": "2026-12-03T03:44:38.179588+00:00"
     },
     {
       "id": "3a36eecc06f3",
@@ -481,7 +466,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:01.101139+00:00",
-      "last_seen": "2026-12-02T04:03:42.236142+00:00"
+      "last_seen": "2026-12-03T03:43:33.335104+00:00"
     },
     {
       "id": "f7b1e198cbf8",
@@ -496,7 +481,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-09T10:08:13.311855+00:00",
-      "last_seen": "2026-12-02T04:01:04.530272+00:00"
+      "last_seen": "2026-12-03T03:40:54.693470+00:00"
     },
     {
       "id": "5f2c2bd0863c",
@@ -511,7 +496,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-03-26T14:44:37.132967+00:00",
-      "last_seen": "2026-12-02T04:06:34.968258+00:00"
+      "last_seen": "2026-12-03T03:46:28.638944+00:00"
     },
     {
       "id": "618c64b215e6",
@@ -526,7 +511,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-06-25T09:27:46.420200+00:00",
-      "last_seen": "2026-12-02T04:06:27.019445+00:00"
+      "last_seen": "2026-12-03T03:46:20.059363+00:00"
     },
     {
       "id": "9a8d835774a2",
@@ -541,7 +526,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-30T15:08:38.658028+00:00",
-      "last_seen": "2026-12-02T04:06:22.258048+00:00"
+      "last_seen": "2026-12-03T03:46:15.057894+00:00"
     },
     {
       "id": "afe17df9ca9d",
@@ -556,7 +541,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-27T17:22:14.784377+00:00",
-      "last_seen": "2026-12-02T04:06:22.861901+00:00"
+      "last_seen": "2026-12-03T03:46:15.683100+00:00"
     },
     {
       "id": "aa4657c80004",
@@ -571,7 +556,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-07-09T23:17:59.038363+00:00",
-      "last_seen": "2026-12-02T04:06:33.587102+00:00"
+      "last_seen": "2026-12-03T03:46:27.371563+00:00"
     }
   ]
 }
