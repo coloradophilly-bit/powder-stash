@@ -1,22 +1,52 @@
 {
-  "generated_at": "2026-12-07T11:08:01.562283+00:00",
+  "generated_at": "2026-12-08T01:36:12.707918+00:00",
   "deal_count": 38,
   "brands_scanned": 49,
   "deals": [
     {
-      "id": "487a249ae8d5",
+      "id": "3b5153e49986",
+      "brand": "Burton Direct",
+      "category": "snowboard",
+      "deal_type": "clearance",
+      "description": "Up to 50% off Sale",
+      "discount": "50% off",
+      "code": null,
+      "url": "https://www.burton.com/us/en/c/sale-gear",
+      "source_url": "https://www.burton.com/us/en/c/sale-gear",
+      "hot": true,
+      "pulse": true,
+      "first_seen": "2026-12-08T01:36:09.924724+00:00",
+      "last_seen": "2026-12-08T01:36:09.924724+00:00"
+    },
+    {
+      "id": "a4967910c3bb",
+      "brand": "Outdoor Research",
+      "category": "outerwear",
+      "deal_type": "clearance",
+      "description": "Up to 60% off \u2014 Men's SuperStrand XT Hoodie, Women's SuperStrand XT Hoodie + 118 more",
+      "discount": "Up to 60% off",
+      "code": null,
+      "url": "https://www.outdoorresearch.com/collections/sale",
+      "source_url": "https://www.outdoorresearch.com/collections/sale/products.json?limit=250",
+      "hot": true,
+      "pulse": true,
+      "first_seen": "2026-12-08T01:35:55.804447+00:00",
+      "last_seen": "2026-12-08T01:35:55.804447+00:00"
+    },
+    {
+      "id": "dd10cb4799d3",
       "brand": "Mons Royale",
       "category": "accessories",
       "deal_type": "active",
-      "description": "Sale \u2014 Decade Merino Fleece Hood - Sienna | Unisex, Mtn Pixel Merino Pom Pom Beanie - Black / White | Unisex Beanie + 3 more",
+      "description": "Sale \u2014 Quad Merino Fleece Jacket - Skyline / Black | Women's Jacket, Yonder Merino Organic Cotton T-Shirt - Mocha | Men's T-Shi...",
       "discount": "Sale",
       "code": null,
       "url": "https://www.monsroyale.com/collections/sale",
       "source_url": "https://www.monsroyale.com/collections/sale/products.json?limit=250",
       "hot": false,
       "pulse": true,
-      "first_seen": "2026-12-07T11:07:47.532907+00:00",
-      "last_seen": "2026-12-07T11:07:47.532907+00:00"
+      "first_seen": "2026-12-08T01:35:56.626871+00:00",
+      "last_seen": "2026-12-08T01:35:56.626871+00:00"
     },
     {
       "id": "bfd3f418967f",
@@ -31,7 +61,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:14.027228+00:00",
-      "last_seen": "2026-12-07T11:01:20.241193+00:00"
+      "last_seen": "2026-12-08T01:29:24.443512+00:00"
     },
     {
       "id": "dcaa956866c1",
@@ -46,7 +76,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:08.597028+00:00",
-      "last_seen": "2026-12-07T11:00:16.959218+00:00"
+      "last_seen": "2026-12-08T01:28:20.714004+00:00"
     },
     {
       "id": "1ffb7e64f171",
@@ -61,7 +91,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:46.738483+00:00",
-      "last_seen": "2026-12-07T11:01:51.664657+00:00"
+      "last_seen": "2026-12-08T01:29:56.219620+00:00"
     },
     {
       "id": "fec0c19b045a",
@@ -76,22 +106,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:12.944299+00:00",
-      "last_seen": "2026-12-07T11:04:13.802794+00:00"
-    },
-    {
-      "id": "4ef9b8b98600",
-      "brand": "Burton Direct",
-      "category": "snowboard",
-      "deal_type": "clearance",
-      "description": "Burton Outlet, Sale & Clearance Gear",
-      "discount": "50% off",
-      "code": null,
-      "url": "https://www.burton.com/us/en/c/sale-gear",
-      "source_url": "https://www.burton.com/us/en/c/sale-gear",
-      "hot": true,
-      "pulse": false,
-      "first_seen": "2026-12-03T03:46:34.110763+00:00",
-      "last_seen": "2026-12-07T11:07:59.106064+00:00"
+      "last_seen": "2026-12-08T01:32:19.634373+00:00"
     },
     {
       "id": "cb5a2235cc0d",
@@ -106,14 +121,14 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:29.148883+00:00",
-      "last_seen": "2026-12-07T11:04:29.584973+00:00"
+      "last_seen": "2026-12-08T01:32:35.451492+00:00"
     },
     {
       "id": "92006d929c51",
       "brand": "Dakine",
       "category": "accessories",
       "deal_type": "clearance",
-      "description": "Up to 50% off \u2014 Daylight DLX Surfboard Bag Thruster X Mayhem - Mayhem Black, Heli Pro Backpack 24L - Spice + 145 more",
+      "description": "Up to 50% off \u2014 Daylight DLX Surfboard Bag Thruster X Mayhem - Mayhem Black, Heli Pro Backpack 24L - Spice + 147 more",
       "discount": "Up to 50% off",
       "code": null,
       "url": "https://www.dakine.com/collections/sale",
@@ -121,7 +136,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-11-28T01:15:05.520909+00:00",
-      "last_seen": "2026-12-07T11:07:42.328172+00:00"
+      "last_seen": "2026-12-08T01:35:50.803192+00:00"
     },
     {
       "id": "4b1a954b21f4",
@@ -136,7 +151,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:18.302024+00:00",
-      "last_seen": "2026-12-07T11:03:26.237263+00:00"
+      "last_seen": "2026-12-08T01:31:31.472473+00:00"
     },
     {
       "id": "99b45387b311",
@@ -151,7 +166,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:30.143770+00:00",
-      "last_seen": "2026-12-07T11:02:38.957320+00:00"
+      "last_seen": "2026-12-08T01:30:43.840387+00:00"
     },
     {
       "id": "39f3beddde93",
@@ -166,7 +181,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:46.236647+00:00",
-      "last_seen": "2026-12-07T11:02:54.691951+00:00"
+      "last_seen": "2026-12-08T01:30:59.744331+00:00"
     },
     {
       "id": "3d7acab28a86",
@@ -181,7 +196,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:02.292592+00:00",
-      "last_seen": "2026-12-07T11:03:10.462709+00:00"
+      "last_seen": "2026-12-08T01:31:15.630358+00:00"
     },
     {
       "id": "e1c37fd7688c",
@@ -196,7 +211,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:25.288835+00:00",
-      "last_seen": "2026-12-07T11:06:20.781091+00:00"
+      "last_seen": "2026-12-08T01:34:28.271047+00:00"
     },
     {
       "id": "a3e321490a7d",
@@ -211,7 +226,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:41.123886+00:00",
-      "last_seen": "2026-12-07T11:00:48.575712+00:00"
+      "last_seen": "2026-12-08T01:28:52.624782+00:00"
     },
     {
       "id": "32c0577ba7b0",
@@ -226,7 +241,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:17.434647+00:00",
-      "last_seen": "2026-12-07T11:05:16.804093+00:00"
+      "last_seen": "2026-12-08T01:33:23.117068+00:00"
     },
     {
       "id": "fe56f525dbf7",
@@ -241,7 +256,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:30.261442+00:00",
-      "last_seen": "2026-12-07T11:01:35.961095+00:00"
+      "last_seen": "2026-12-08T01:29:40.300531+00:00"
     },
     {
       "id": "3a28943eac43",
@@ -256,7 +271,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:41.583440+00:00",
-      "last_seen": "2026-12-07T11:06:36.521308+00:00"
+      "last_seen": "2026-12-08T01:34:44.136487+00:00"
     },
     {
       "id": "3f593271fb4b",
@@ -271,7 +286,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-06T05:10:11.780080+00:00",
-      "last_seen": "2026-12-07T11:06:52.349424+00:00"
+      "last_seen": "2026-12-08T01:35:00.193440+00:00"
     },
     {
       "id": "c6a2c2aef1af",
@@ -286,7 +301,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:14.744843+00:00",
-      "last_seen": "2026-12-07T11:07:08.534119+00:00"
+      "last_seen": "2026-12-08T01:35:16.362897+00:00"
     },
     {
       "id": "e9895f4d7976",
@@ -301,7 +316,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:44:58.116829+00:00",
-      "last_seen": "2026-12-07T11:02:07.443517+00:00"
+      "last_seen": "2026-12-08T01:30:12.077107+00:00"
     },
     {
       "id": "518fdda94d62",
@@ -316,22 +331,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:31.615528+00:00",
-      "last_seen": "2026-12-07T11:07:24.582053+00:00"
-    },
-    {
-      "id": "27120e44c3e5",
-      "brand": "Outdoor Research",
-      "category": "outerwear",
-      "deal_type": "clearance",
-      "description": "Up to 60% off \u2014 Men's SuperStrand XT Hoodie, Women's SuperStrand XT Hoodie + 121 more",
-      "discount": "Up to 60% off",
-      "code": null,
-      "url": "https://www.outdoorresearch.com/collections/sale",
-      "source_url": "https://www.outdoorresearch.com/collections/sale/products.json?limit=250",
-      "hot": true,
-      "pulse": false,
-      "first_seen": "2026-12-05T03:29:03.068840+00:00",
-      "last_seen": "2026-12-07T11:07:46.783510+00:00"
+      "last_seen": "2026-12-08T01:35:32.612444+00:00"
     },
     {
       "id": "b0151e4540ba",
@@ -346,7 +346,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:51.115151+00:00",
-      "last_seen": "2026-12-07T11:05:48.492587+00:00"
+      "last_seen": "2026-12-08T01:33:55.623485+00:00"
     },
     {
       "id": "810cc31ce1ec",
@@ -361,7 +361,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:24.950717+00:00",
-      "last_seen": "2026-12-07T11:00:32.797161+00:00"
+      "last_seen": "2026-12-08T01:28:36.617591+00:00"
     },
     {
       "id": "c9b16f900293",
@@ -376,7 +376,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-04T04:59:30.785119+00:00",
-      "last_seen": "2026-12-07T11:01:04.451653+00:00"
+      "last_seen": "2026-12-08T01:29:08.517730+00:00"
     },
     {
       "id": "da6203343c51",
@@ -391,7 +391,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:33.712547+00:00",
-      "last_seen": "2026-12-07T11:05:32.704203+00:00"
+      "last_seen": "2026-12-08T01:33:39.073422+00:00"
     },
     {
       "id": "f073230a6362",
@@ -406,7 +406,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-31T13:23:04.695823+00:00",
-      "last_seen": "2026-12-07T11:03:41.954206+00:00"
+      "last_seen": "2026-12-08T01:31:47.376102+00:00"
     },
     {
       "id": "86575678699c",
@@ -421,7 +421,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-11-25T23:04:20.354667+00:00",
-      "last_seen": "2026-12-07T11:07:48.542078+00:00"
+      "last_seen": "2026-12-08T01:35:57.640350+00:00"
     },
     {
       "id": "2618feb52e08",
@@ -436,7 +436,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:48.391357+00:00",
-      "last_seen": "2026-12-07T11:07:40.612096+00:00"
+      "last_seen": "2026-12-08T01:35:48.772273+00:00"
     },
     {
       "id": "3c6f8b85611d",
@@ -451,7 +451,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-02T04:06:36.338234+00:00",
-      "last_seen": "2026-12-07T11:07:55.300940+00:00"
+      "last_seen": "2026-12-08T01:36:05.836543+00:00"
     },
     {
       "id": "aaeae822d5a7",
@@ -466,7 +466,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-12T18:43:29.890489+00:00",
-      "last_seen": "2026-12-07T11:06:04.589288+00:00"
+      "last_seen": "2026-12-08T01:34:11.890875+00:00"
     },
     {
       "id": "3a36eecc06f3",
@@ -481,7 +481,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:01.101139+00:00",
-      "last_seen": "2026-12-07T11:05:01.039217+00:00"
+      "last_seen": "2026-12-08T01:33:07.178940+00:00"
     },
     {
       "id": "f7b1e198cbf8",
@@ -496,7 +496,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-09T10:08:13.311855+00:00",
-      "last_seen": "2026-12-07T11:02:23.265257+00:00"
+      "last_seen": "2026-12-08T01:30:27.964218+00:00"
     },
     {
       "id": "5f2c2bd0863c",
@@ -511,7 +511,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-03-26T14:44:37.132967+00:00",
-      "last_seen": "2026-12-07T11:07:53.901600+00:00"
+      "last_seen": "2026-12-08T01:36:04.133181+00:00"
     },
     {
       "id": "618c64b215e6",
@@ -526,7 +526,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-06-25T09:27:46.420200+00:00",
-      "last_seen": "2026-12-07T11:07:45.859285+00:00"
+      "last_seen": "2026-12-08T01:35:54.655075+00:00"
     },
     {
       "id": "9a8d835774a2",
@@ -541,7 +541,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-30T15:08:38.658028+00:00",
-      "last_seen": "2026-12-07T11:07:41.144483+00:00"
+      "last_seen": "2026-12-08T01:35:49.454394+00:00"
     },
     {
       "id": "afe17df9ca9d",
@@ -556,7 +556,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-27T17:22:14.784377+00:00",
-      "last_seen": "2026-12-07T11:07:41.744494+00:00"
+      "last_seen": "2026-12-08T01:35:50.083966+00:00"
     },
     {
       "id": "aa4657c80004",
@@ -571,7 +571,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-07-09T23:17:59.038363+00:00",
-      "last_seen": "2026-12-07T11:07:52.686373+00:00"
+      "last_seen": "2026-12-08T01:36:02.921178+00:00"
     }
   ]
 }
