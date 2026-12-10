@@ -1,22 +1,37 @@
 {
-  "generated_at": "2026-12-10T00:43:51.405838+00:00",
+  "generated_at": "2026-12-10T15:11:16.210106+00:00",
   "deal_count": 38,
   "brands_scanned": 49,
   "deals": [
     {
-      "id": "4010d45dc739",
+      "id": "9a8d835774a2",
+      "brand": "Jones Snowboards",
+      "category": "snowboard",
+      "deal_type": "active",
+      "description": "Sale \u2014 Men's Flagship Snowboard 2025, Men\u2019s Shastarama Recycled Hoodie 2026 + 3 more",
+      "discount": "Sale",
+      "code": null,
+      "url": "https://www.jonessnowboards.com/collections/sale",
+      "source_url": "https://www.jonessnowboards.com/collections/sale/products.json?limit=250",
+      "hot": false,
+      "pulse": true,
+      "first_seen": "2026-12-10T15:10:54.335495+00:00",
+      "last_seen": "2026-12-10T15:10:54.335495+00:00"
+    },
+    {
+      "id": "f04a390cc36a",
       "brand": "Mons Royale",
       "category": "accessories",
       "deal_type": "active",
-      "description": "Sale \u2014 Bella Merino Long Sleeve Hood - Rock Leopard / Black | Women's Long Sleeve Top, Horizon Merino Crew - Dark Olive | Men's...",
+      "description": "Sale \u2014 Inversion Merino Hoodie - Light Grey Heather | Women's Hoodie, Larker Merino Bucket Hat - Natures Odyssey | Unisex Hat +...",
       "discount": "Sale",
       "code": null,
       "url": "https://www.monsroyale.com/collections/sale",
       "source_url": "https://www.monsroyale.com/collections/sale/products.json?limit=250",
       "hot": false,
       "pulse": true,
-      "first_seen": "2026-12-10T00:43:35.094314+00:00",
-      "last_seen": "2026-12-10T00:43:35.094314+00:00"
+      "first_seen": "2026-12-10T15:11:00.987888+00:00",
+      "last_seen": "2026-12-10T15:11:00.987888+00:00"
     },
     {
       "id": "bfd3f418967f",
@@ -31,7 +46,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:14.027228+00:00",
-      "last_seen": "2026-12-10T00:37:01.273964+00:00"
+      "last_seen": "2026-12-10T15:04:31.072416+00:00"
     },
     {
       "id": "dcaa956866c1",
@@ -46,7 +61,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:08.597028+00:00",
-      "last_seen": "2026-12-10T00:35:57.105876+00:00"
+      "last_seen": "2026-12-10T15:03:26.875639+00:00"
     },
     {
       "id": "1ffb7e64f171",
@@ -61,7 +76,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:46.738483+00:00",
-      "last_seen": "2026-12-10T00:37:33.134778+00:00"
+      "last_seen": "2026-12-10T15:05:02.863162+00:00"
     },
     {
       "id": "fec0c19b045a",
@@ -76,7 +91,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:12.944299+00:00",
-      "last_seen": "2026-12-10T00:39:57.109805+00:00"
+      "last_seen": "2026-12-10T15:07:25.720184+00:00"
     },
     {
       "id": "3b5153e49986",
@@ -91,7 +106,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-08T01:36:09.924724+00:00",
-      "last_seen": "2026-12-10T00:43:48.968268+00:00"
+      "last_seen": "2026-12-10T15:11:13.599403+00:00"
     },
     {
       "id": "cb5a2235cc0d",
@@ -106,14 +121,14 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:29.148883+00:00",
-      "last_seen": "2026-12-10T00:40:13.033866+00:00"
+      "last_seen": "2026-12-10T15:07:41.589989+00:00"
     },
     {
       "id": "92006d929c51",
       "brand": "Dakine",
       "category": "accessories",
       "deal_type": "clearance",
-      "description": "Up to 50% off \u2014 Daylight DLX Surfboard Bag Thruster X Mayhem - Mayhem Black, Heli Pro Backpack 24L - Spice + 145 more",
+      "description": "Up to 50% off \u2014 Daylight DLX Surfboard Bag Thruster X Mayhem - Mayhem Black, Heli Pro Backpack 24L - Spice + 144 more",
       "discount": "Up to 50% off",
       "code": null,
       "url": "https://www.dakine.com/collections/sale",
@@ -121,7 +136,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-11-28T01:15:05.520909+00:00",
-      "last_seen": "2026-12-10T00:43:29.444690+00:00"
+      "last_seen": "2026-12-10T15:10:55.521743+00:00"
     },
     {
       "id": "4b1a954b21f4",
@@ -136,7 +151,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:18.302024+00:00",
-      "last_seen": "2026-12-10T00:39:08.954064+00:00"
+      "last_seen": "2026-12-10T15:06:38.221557+00:00"
     },
     {
       "id": "99b45387b311",
@@ -151,7 +166,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:30.143770+00:00",
-      "last_seen": "2026-12-10T00:38:21.008602+00:00"
+      "last_seen": "2026-12-10T15:05:50.709207+00:00"
     },
     {
       "id": "39f3beddde93",
@@ -166,7 +181,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:46.236647+00:00",
-      "last_seen": "2026-12-10T00:38:37.030973+00:00"
+      "last_seen": "2026-12-10T15:06:06.529532+00:00"
     },
     {
       "id": "3d7acab28a86",
@@ -181,7 +196,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:02.292592+00:00",
-      "last_seen": "2026-12-10T00:38:53.043918+00:00"
+      "last_seen": "2026-12-10T15:06:22.409812+00:00"
     },
     {
       "id": "e1c37fd7688c",
@@ -196,7 +211,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:25.288835+00:00",
-      "last_seen": "2026-12-10T00:42:06.592584+00:00"
+      "last_seen": "2026-12-10T15:09:33.821451+00:00"
     },
     {
       "id": "a3e321490a7d",
@@ -211,7 +226,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:41.123886+00:00",
-      "last_seen": "2026-12-10T00:36:29.212357+00:00"
+      "last_seen": "2026-12-10T15:03:58.769105+00:00"
     },
     {
       "id": "32c0577ba7b0",
@@ -226,7 +241,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:17.434647+00:00",
-      "last_seen": "2026-12-10T00:41:01.125226+00:00"
+      "last_seen": "2026-12-10T15:08:28.978503+00:00"
     },
     {
       "id": "fe56f525dbf7",
@@ -241,7 +256,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:30.261442+00:00",
-      "last_seen": "2026-12-10T00:37:17.213955+00:00"
+      "last_seen": "2026-12-10T15:04:46.920487+00:00"
     },
     {
       "id": "3a28943eac43",
@@ -256,7 +271,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:41.583440+00:00",
-      "last_seen": "2026-12-10T00:42:22.513033+00:00"
+      "last_seen": "2026-12-10T15:09:49.590669+00:00"
     },
     {
       "id": "3f593271fb4b",
@@ -271,7 +286,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-06T05:10:11.780080+00:00",
-      "last_seen": "2026-12-10T00:42:38.593187+00:00"
+      "last_seen": "2026-12-10T15:10:05.602631+00:00"
     },
     {
       "id": "c6a2c2aef1af",
@@ -286,7 +301,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:14.744843+00:00",
-      "last_seen": "2026-12-10T00:42:54.888797+00:00"
+      "last_seen": "2026-12-10T15:10:21.593655+00:00"
     },
     {
       "id": "e9895f4d7976",
@@ -301,7 +316,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:44:58.116829+00:00",
-      "last_seen": "2026-12-10T00:37:49.119393+00:00"
+      "last_seen": "2026-12-10T15:05:18.759341+00:00"
     },
     {
       "id": "518fdda94d62",
@@ -316,7 +331,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:31.615528+00:00",
-      "last_seen": "2026-12-10T00:43:11.087897+00:00"
+      "last_seen": "2026-12-10T15:10:37.725554+00:00"
     },
     {
       "id": "a4967910c3bb",
@@ -331,7 +346,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-08T01:35:55.804447+00:00",
-      "last_seen": "2026-12-10T00:43:34.329653+00:00"
+      "last_seen": "2026-12-10T15:11:00.144489+00:00"
     },
     {
       "id": "b0151e4540ba",
@@ -346,7 +361,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:51.115151+00:00",
-      "last_seen": "2026-12-10T00:41:33.757743+00:00"
+      "last_seen": "2026-12-10T15:09:01.527367+00:00"
     },
     {
       "id": "810cc31ce1ec",
@@ -361,7 +376,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:24.950717+00:00",
-      "last_seen": "2026-12-10T00:36:13.063516+00:00"
+      "last_seen": "2026-12-10T15:03:42.718050+00:00"
     },
     {
       "id": "c9b16f900293",
@@ -376,7 +391,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-04T04:59:30.785119+00:00",
-      "last_seen": "2026-12-10T00:36:45.250857+00:00"
+      "last_seen": "2026-12-10T15:04:14.991067+00:00"
     },
     {
       "id": "da6203343c51",
@@ -391,7 +406,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:33.712547+00:00",
-      "last_seen": "2026-12-10T00:41:17.142285+00:00"
+      "last_seen": "2026-12-10T15:08:44.833687+00:00"
     },
     {
       "id": "f073230a6362",
@@ -406,7 +421,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-31T13:23:04.695823+00:00",
-      "last_seen": "2026-12-10T00:39:24.904394+00:00"
+      "last_seen": "2026-12-10T15:06:54.110683+00:00"
     },
     {
       "id": "86575678699c",
@@ -421,7 +436,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-11-25T23:04:20.354667+00:00",
-      "last_seen": "2026-12-10T00:43:36.126742+00:00"
+      "last_seen": "2026-12-10T15:11:01.880122+00:00"
     },
     {
       "id": "2618feb52e08",
@@ -436,7 +451,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:48.391357+00:00",
-      "last_seen": "2026-12-10T00:43:27.477880+00:00"
+      "last_seen": "2026-12-10T15:10:53.704379+00:00"
     },
     {
       "id": "2374ffedad10",
@@ -451,7 +466,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-09T09:58:44.127171+00:00",
-      "last_seen": "2026-12-10T00:43:44.886081+00:00"
+      "last_seen": "2026-12-10T15:11:09.599185+00:00"
     },
     {
       "id": "aaeae822d5a7",
@@ -466,7 +481,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-12T18:43:29.890489+00:00",
-      "last_seen": "2026-12-10T00:41:50.064908+00:00"
+      "last_seen": "2026-12-10T15:09:17.598273+00:00"
     },
     {
       "id": "3a36eecc06f3",
@@ -481,7 +496,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:01.101139+00:00",
-      "last_seen": "2026-12-10T00:40:45.006464+00:00"
+      "last_seen": "2026-12-10T15:08:13.057679+00:00"
     },
     {
       "id": "f7b1e198cbf8",
@@ -496,7 +511,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-09T10:08:13.311855+00:00",
-      "last_seen": "2026-12-10T00:38:05.074828+00:00"
+      "last_seen": "2026-12-10T15:05:34.749876+00:00"
     },
     {
       "id": "5f2c2bd0863c",
@@ -511,7 +526,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-03-26T14:44:37.132967+00:00",
-      "last_seen": "2026-12-10T00:43:43.276441+00:00"
+      "last_seen": "2026-12-10T15:11:07.874117+00:00"
     },
     {
       "id": "618c64b215e6",
@@ -526,22 +541,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-06-25T09:27:46.420200+00:00",
-      "last_seen": "2026-12-10T00:43:33.292700+00:00"
-    },
-    {
-      "id": "80d36b94f2be",
-      "brand": "Jones Snowboards",
-      "category": "snowboard",
-      "deal_type": "active",
-      "description": "Sale \u2014 Men's Flagship Snowboard 2025, Men's Orion Snowboard Binding 2026 + 3 more",
-      "discount": "Sale",
-      "code": null,
-      "url": "https://www.jonessnowboards.com/collections/sale",
-      "source_url": "https://www.jonessnowboards.com/collections/sale/products.json?limit=250",
-      "hot": false,
-      "pulse": false,
-      "first_seen": "2026-12-09T09:58:30.786158+00:00",
-      "last_seen": "2026-12-10T00:43:28.109739+00:00"
+      "last_seen": "2026-12-10T15:10:59.136507+00:00"
     },
     {
       "id": "afe17df9ca9d",
@@ -556,7 +556,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-27T17:22:14.784377+00:00",
-      "last_seen": "2026-12-10T00:43:28.727265+00:00"
+      "last_seen": "2026-12-10T15:10:54.867500+00:00"
     },
     {
       "id": "aa4657c80004",
@@ -571,7 +571,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-07-09T23:17:59.038363+00:00",
-      "last_seen": "2026-12-10T00:43:41.889464+00:00"
+      "last_seen": "2026-12-10T15:11:06.411825+00:00"
     }
   ]
 }
