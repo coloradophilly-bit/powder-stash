@@ -1,23 +1,8 @@
 {
-  "generated_at": "2026-12-19T22:55:47.057242+00:00",
+  "generated_at": "2026-12-20T01:49:07.685651+00:00",
   "deal_count": 38,
   "brands_scanned": 49,
   "deals": [
-    {
-      "id": "2c051a92c83c",
-      "brand": "Mons Royale",
-      "category": "accessories",
-      "deal_type": "active",
-      "description": "Sale \u2014 Breezer Merino Short Sleeve Shirt - Dried Eucalyptus | Women's Shirt, Mtn Pixel Merino Pom Pom Beanie - Purple Bolt / Bl...",
-      "discount": "Sale",
-      "code": null,
-      "url": "https://www.monsroyale.com/collections/sale",
-      "source_url": "https://www.monsroyale.com/collections/sale/products.json?limit=250",
-      "hot": false,
-      "pulse": true,
-      "first_seen": "2026-12-19T22:55:33.876464+00:00",
-      "last_seen": "2026-12-19T22:55:33.876464+00:00"
-    },
     {
       "id": "bfd3f418967f",
       "brand": "Armada Skis",
@@ -31,7 +16,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:14.027228+00:00",
-      "last_seen": "2026-12-19T22:48:27.632872+00:00"
+      "last_seen": "2026-12-20T01:42:25.980025+00:00"
     },
     {
       "id": "dcaa956866c1",
@@ -46,7 +31,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:08.597028+00:00",
-      "last_seen": "2026-12-19T22:47:24.487870+00:00"
+      "last_seen": "2026-12-20T01:41:22.713010+00:00"
     },
     {
       "id": "1ffb7e64f171",
@@ -61,7 +46,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:46.738483+00:00",
-      "last_seen": "2026-12-19T22:48:59.069146+00:00"
+      "last_seen": "2026-12-20T01:42:57.591486+00:00"
     },
     {
       "id": "fec0c19b045a",
@@ -76,7 +61,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:12.944299+00:00",
-      "last_seen": "2026-12-19T22:51:21.136973+00:00"
+      "last_seen": "2026-12-20T01:45:20.155348+00:00"
     },
     {
       "id": "3b5153e49986",
@@ -91,7 +76,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-08T01:36:09.924724+00:00",
-      "last_seen": "2026-12-19T22:55:44.629462+00:00"
+      "last_seen": "2026-12-20T01:49:05.449570+00:00"
     },
     {
       "id": "cb5a2235cc0d",
@@ -106,14 +91,14 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:29.148883+00:00",
-      "last_seen": "2026-12-19T22:51:36.922916+00:00"
+      "last_seen": "2026-12-20T01:45:35.957384+00:00"
     },
     {
       "id": "92006d929c51",
       "brand": "Dakine",
       "category": "accessories",
       "deal_type": "clearance",
-      "description": "Up to 50% off \u2014 Daylight DLX Surfboard Bag Thruster X Mayhem - Mayhem Black, Heli Pro Backpack 24L - Spice + 120 more",
+      "description": "Up to 50% off \u2014 Daylight DLX Surfboard Bag Thruster X Mayhem - Mayhem Black, Heli Pro Backpack 24L - Spice + 119 more",
       "discount": "Up to 50% off",
       "code": null,
       "url": "https://www.dakine.com/collections/sale",
@@ -121,7 +106,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-11-28T01:15:05.520909+00:00",
-      "last_seen": "2026-12-19T22:54:49.310205+00:00"
+      "last_seen": "2026-12-20T01:48:49.192086+00:00"
     },
     {
       "id": "4b1a954b21f4",
@@ -136,7 +121,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:18.302024+00:00",
-      "last_seen": "2026-12-19T22:50:33.499151+00:00"
+      "last_seen": "2026-12-20T01:44:32.362388+00:00"
     },
     {
       "id": "99b45387b311",
@@ -151,7 +136,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:30.143770+00:00",
-      "last_seen": "2026-12-19T22:49:46.344022+00:00"
+      "last_seen": "2026-12-20T01:43:44.987253+00:00"
     },
     {
       "id": "39f3beddde93",
@@ -166,7 +151,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:46.236647+00:00",
-      "last_seen": "2026-12-19T22:50:02.103828+00:00"
+      "last_seen": "2026-12-20T01:44:00.880721+00:00"
     },
     {
       "id": "3d7acab28a86",
@@ -181,7 +166,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:02.292592+00:00",
-      "last_seen": "2026-12-19T22:50:17.821415+00:00"
+      "last_seen": "2026-12-20T01:44:16.676550+00:00"
     },
     {
       "id": "e1c37fd7688c",
@@ -196,7 +181,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:25.288835+00:00",
-      "last_seen": "2026-12-19T22:53:28.243871+00:00"
+      "last_seen": "2026-12-20T01:47:27.511967+00:00"
     },
     {
       "id": "a3e321490a7d",
@@ -211,7 +196,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:41.123886+00:00",
-      "last_seen": "2026-12-19T22:47:55.998475+00:00"
+      "last_seen": "2026-12-20T01:41:54.253576+00:00"
     },
     {
       "id": "32c0577ba7b0",
@@ -226,7 +211,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:17.434647+00:00",
-      "last_seen": "2026-12-19T22:52:24.102697+00:00"
+      "last_seen": "2026-12-20T01:46:23.086264+00:00"
     },
     {
       "id": "fe56f525dbf7",
@@ -241,7 +226,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:30.261442+00:00",
-      "last_seen": "2026-12-19T22:48:43.361191+00:00"
+      "last_seen": "2026-12-20T01:42:41.777842+00:00"
     },
     {
       "id": "3a28943eac43",
@@ -256,7 +241,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:41.583440+00:00",
-      "last_seen": "2026-12-19T22:53:43.953994+00:00"
+      "last_seen": "2026-12-20T01:47:43.294170+00:00"
     },
     {
       "id": "3f593271fb4b",
@@ -271,7 +256,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-06T05:10:11.780080+00:00",
-      "last_seen": "2026-12-19T22:53:59.747205+00:00"
+      "last_seen": "2026-12-20T01:47:59.155752+00:00"
     },
     {
       "id": "c6a2c2aef1af",
@@ -286,7 +271,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:14.744843+00:00",
-      "last_seen": "2026-12-19T22:54:15.681146+00:00"
+      "last_seen": "2026-12-20T01:48:15.117245+00:00"
     },
     {
       "id": "e9895f4d7976",
@@ -301,7 +286,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:44:58.116829+00:00",
-      "last_seen": "2026-12-19T22:49:14.885075+00:00"
+      "last_seen": "2026-12-20T01:43:13.381815+00:00"
     },
     {
       "id": "518fdda94d62",
@@ -316,7 +301,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:31.615528+00:00",
-      "last_seen": "2026-12-19T22:54:31.697672+00:00"
+      "last_seen": "2026-12-20T01:48:31.243250+00:00"
     },
     {
       "id": "041876f1c593",
@@ -331,7 +316,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-18T19:37:30.952452+00:00",
-      "last_seen": "2026-12-19T22:55:33.342825+00:00"
+      "last_seen": "2026-12-20T01:48:53.197300+00:00"
     },
     {
       "id": "b0151e4540ba",
@@ -346,7 +331,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:51.115151+00:00",
-      "last_seen": "2026-12-19T22:52:55.962131+00:00"
+      "last_seen": "2026-12-20T01:46:55.235342+00:00"
     },
     {
       "id": "810cc31ce1ec",
@@ -361,7 +346,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:24.950717+00:00",
-      "last_seen": "2026-12-19T22:47:40.263776+00:00"
+      "last_seen": "2026-12-20T01:41:38.459701+00:00"
     },
     {
       "id": "c9b16f900293",
@@ -376,7 +361,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-04T04:59:30.785119+00:00",
-      "last_seen": "2026-12-19T22:48:11.796785+00:00"
+      "last_seen": "2026-12-20T01:42:10.125044+00:00"
     },
     {
       "id": "da6203343c51",
@@ -391,7 +376,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:33.712547+00:00",
-      "last_seen": "2026-12-19T22:52:39.764684+00:00"
+      "last_seen": "2026-12-20T01:46:38.881378+00:00"
     },
     {
       "id": "f073230a6362",
@@ -406,7 +391,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-31T13:23:04.695823+00:00",
-      "last_seen": "2026-12-19T22:50:49.293897+00:00"
+      "last_seen": "2026-12-20T01:44:48.186761+00:00"
     },
     {
       "id": "0943e69a362c",
@@ -421,7 +406,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-15T08:25:04.234999+00:00",
-      "last_seen": "2026-12-19T22:55:34.695000+00:00"
+      "last_seen": "2026-12-20T01:48:54.634279+00:00"
     },
     {
       "id": "2618feb52e08",
@@ -436,7 +421,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:48.391357+00:00",
-      "last_seen": "2026-12-19T22:54:47.682297+00:00"
+      "last_seen": "2026-12-20T01:48:47.214378+00:00"
     },
     {
       "id": "24e2928b1b0f",
@@ -451,7 +436,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-16T15:56:40.801202+00:00",
-      "last_seen": "2026-12-19T22:55:41.036503+00:00"
+      "last_seen": "2026-12-20T01:49:01.112182+00:00"
     },
     {
       "id": "aaeae822d5a7",
@@ -466,7 +451,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-12T18:43:29.890489+00:00",
-      "last_seen": "2026-12-19T22:53:12.092010+00:00"
+      "last_seen": "2026-12-20T01:47:11.406690+00:00"
     },
     {
       "id": "3a36eecc06f3",
@@ -481,7 +466,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:01.101139+00:00",
-      "last_seen": "2026-12-19T22:52:08.373737+00:00"
+      "last_seen": "2026-12-20T01:46:07.343106+00:00"
     },
     {
       "id": "f7b1e198cbf8",
@@ -496,7 +481,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-09T10:08:13.311855+00:00",
-      "last_seen": "2026-12-19T22:49:30.600389+00:00"
+      "last_seen": "2026-12-20T01:43:29.222994+00:00"
     },
     {
       "id": "5f2c2bd0863c",
@@ -511,7 +496,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-03-26T14:44:37.132967+00:00",
-      "last_seen": "2026-12-19T22:55:39.712764+00:00"
+      "last_seen": "2026-12-20T01:48:59.501504+00:00"
     },
     {
       "id": "618c64b215e6",
@@ -526,7 +511,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-06-25T09:27:46.420200+00:00",
-      "last_seen": "2026-12-19T22:55:32.384044+00:00"
+      "last_seen": "2026-12-20T01:48:52.241154+00:00"
     },
     {
       "id": "9a8d835774a2",
@@ -541,7 +526,22 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-12-10T15:10:54.335495+00:00",
-      "last_seen": "2026-12-19T22:54:48.207172+00:00"
+      "last_seen": "2026-12-20T01:48:48.052884+00:00"
+    },
+    {
+      "id": "2c051a92c83c",
+      "brand": "Mons Royale",
+      "category": "accessories",
+      "deal_type": "active",
+      "description": "Sale \u2014 Breezer Merino Short Sleeve Shirt - Dried Eucalyptus | Women's Shirt, Mtn Pixel Merino Pom Pom Beanie - Purple Bolt / Bl...",
+      "discount": "Sale",
+      "code": null,
+      "url": "https://www.monsroyale.com/collections/sale",
+      "source_url": "https://www.monsroyale.com/collections/sale/products.json?limit=250",
+      "hot": false,
+      "pulse": false,
+      "first_seen": "2026-12-19T22:55:33.876464+00:00",
+      "last_seen": "2026-12-20T01:48:53.810871+00:00"
     },
     {
       "id": "afe17df9ca9d",
@@ -556,7 +556,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-27T17:22:14.784377+00:00",
-      "last_seen": "2026-12-19T22:54:48.731331+00:00"
+      "last_seen": "2026-12-20T01:48:48.597977+00:00"
     },
     {
       "id": "aa4657c80004",
@@ -571,7 +571,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-07-09T23:17:59.038363+00:00",
-      "last_seen": "2026-12-19T22:55:38.556451+00:00"
+      "last_seen": "2026-12-20T01:48:58.411333+00:00"
     }
   ]
 }
