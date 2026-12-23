@@ -1,52 +1,37 @@
 {
-  "generated_at": "2026-12-22T22:54:27.762787+00:00",
+  "generated_at": "2026-12-23T03:13:44.210610+00:00",
   "deal_count": 38,
   "brands_scanned": 49,
   "deals": [
     {
-      "id": "1d7836bcfbb2",
+      "id": "cb5550b69050",
       "brand": "Dakine",
       "category": "accessories",
       "deal_type": "clearance",
-      "description": "Up to 50% off \u2014 Heli Pro Backpack 24L - Spice, Mission Pro Backpack 32L - Rubber + 116 more",
+      "description": "Up to 50% off \u2014 Heli Pro Backpack 24L - Spice, Womens Heli Pro Backpack 20L X B4BC - B4BC Kingdom + 116 more",
       "discount": "Up to 50% off",
       "code": null,
       "url": "https://www.dakine.com/collections/sale",
       "source_url": "https://www.dakine.com/collections/sale/products.json?limit=250",
       "hot": true,
       "pulse": true,
-      "first_seen": "2026-12-22T22:54:08.870577+00:00",
-      "last_seen": "2026-12-22T22:54:08.870577+00:00"
+      "first_seen": "2026-12-23T03:13:24.205956+00:00",
+      "last_seen": "2026-12-23T03:13:24.205956+00:00"
     },
     {
-      "id": "336f680b7961",
-      "brand": "Smith Optics",
-      "category": "goggles",
+      "id": "23941e62223b",
+      "brand": "Outdoor Research",
+      "category": "outerwear",
       "deal_type": "clearance",
-      "description": "Unlock 30% Off Prescription Eyewear Limited-Time: Free Gift with Orders $275+ New Athlete Collab Goggles Just Dropped",
-      "discount": "40% off",
+      "description": "Up to 60% off \u2014 Men's SuperStrand XT Hoodie, Women's SuperStrand XT Hoodie + 113 more",
+      "discount": "Up to 60% off",
       "code": null,
-      "url": "https://www.smithoptics.com/en-us/sale/",
-      "source_url": "https://www.smithoptics.com/en-us/sale/",
+      "url": "https://www.outdoorresearch.com/collections/sale",
+      "source_url": "https://www.outdoorresearch.com/collections/sale/products.json?limit=250",
       "hot": true,
       "pulse": true,
-      "first_seen": "2026-12-22T22:54:21.558328+00:00",
-      "last_seen": "2026-12-22T22:54:21.558328+00:00"
-    },
-    {
-      "id": "03140acfba1a",
-      "brand": "Mons Royale",
-      "category": "accessories",
-      "deal_type": "active",
-      "description": "Sale \u2014 Diversion Merino Bike Jersey Long Sleeve - Grunge / Black | Women's Bike Jersey, Icon Merino T-Shirt - Rock Leopard | Wo...",
-      "discount": "Sale",
-      "code": null,
-      "url": "https://www.monsroyale.com/collections/sale",
-      "source_url": "https://www.monsroyale.com/collections/sale/products.json?limit=250",
-      "hot": false,
-      "pulse": true,
-      "first_seen": "2026-12-22T22:54:13.715944+00:00",
-      "last_seen": "2026-12-22T22:54:13.715944+00:00"
+      "first_seen": "2026-12-23T03:13:28.853129+00:00",
+      "last_seen": "2026-12-23T03:13:28.853129+00:00"
     },
     {
       "id": "bfd3f418967f",
@@ -61,7 +46,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:14.027228+00:00",
-      "last_seen": "2026-12-22T22:47:44.953191+00:00"
+      "last_seen": "2026-12-23T03:06:59.939060+00:00"
     },
     {
       "id": "dcaa956866c1",
@@ -76,7 +61,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:08.597028+00:00",
-      "last_seen": "2026-12-22T22:46:41.329247+00:00"
+      "last_seen": "2026-12-23T03:05:56.423576+00:00"
     },
     {
       "id": "1ffb7e64f171",
@@ -91,7 +76,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:46.738483+00:00",
-      "last_seen": "2026-12-22T22:48:16.586910+00:00"
+      "last_seen": "2026-12-23T03:07:31.517262+00:00"
     },
     {
       "id": "fec0c19b045a",
@@ -106,7 +91,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:12.944299+00:00",
-      "last_seen": "2026-12-22T22:50:39.224749+00:00"
+      "last_seen": "2026-12-23T03:09:54.460706+00:00"
     },
     {
       "id": "3b5153e49986",
@@ -121,7 +106,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-08T01:36:09.924724+00:00",
-      "last_seen": "2026-12-22T22:54:25.541984+00:00"
+      "last_seen": "2026-12-23T03:13:41.843331+00:00"
     },
     {
       "id": "cb5a2235cc0d",
@@ -136,7 +121,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:29.148883+00:00",
-      "last_seen": "2026-12-22T22:50:55.109951+00:00"
+      "last_seen": "2026-12-23T03:10:10.352867+00:00"
     },
     {
       "id": "4b1a954b21f4",
@@ -151,7 +136,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:18.302024+00:00",
-      "last_seen": "2026-12-22T22:49:51.502552+00:00"
+      "last_seen": "2026-12-23T03:09:06.700141+00:00"
     },
     {
       "id": "99b45387b311",
@@ -166,7 +151,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:30.143770+00:00",
-      "last_seen": "2026-12-22T22:49:04.138148+00:00"
+      "last_seen": "2026-12-23T03:08:18.996016+00:00"
     },
     {
       "id": "39f3beddde93",
@@ -181,7 +166,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:46.236647+00:00",
-      "last_seen": "2026-12-22T22:49:19.939223+00:00"
+      "last_seen": "2026-12-23T03:08:34.919013+00:00"
     },
     {
       "id": "3d7acab28a86",
@@ -196,7 +181,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:02.292592+00:00",
-      "last_seen": "2026-12-22T22:49:35.722294+00:00"
+      "last_seen": "2026-12-23T03:08:50.821328+00:00"
     },
     {
       "id": "e1c37fd7688c",
@@ -211,7 +196,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:25.288835+00:00",
-      "last_seen": "2026-12-22T22:52:47.276997+00:00"
+      "last_seen": "2026-12-23T03:12:02.653755+00:00"
     },
     {
       "id": "a3e321490a7d",
@@ -226,7 +211,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:41.123886+00:00",
-      "last_seen": "2026-12-22T22:47:13.289229+00:00"
+      "last_seen": "2026-12-23T03:06:28.137780+00:00"
     },
     {
       "id": "32c0577ba7b0",
@@ -241,7 +226,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:17.434647+00:00",
-      "last_seen": "2026-12-22T22:51:42.689115+00:00"
+      "last_seen": "2026-12-23T03:10:58.090261+00:00"
     },
     {
       "id": "fe56f525dbf7",
@@ -256,7 +241,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:30.261442+00:00",
-      "last_seen": "2026-12-22T22:48:00.773847+00:00"
+      "last_seen": "2026-12-23T03:07:15.762672+00:00"
     },
     {
       "id": "3a28943eac43",
@@ -271,7 +256,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:41.583440+00:00",
-      "last_seen": "2026-12-22T22:53:03.038556+00:00"
+      "last_seen": "2026-12-23T03:12:18.458308+00:00"
     },
     {
       "id": "3f593271fb4b",
@@ -286,7 +271,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-06T05:10:11.780080+00:00",
-      "last_seen": "2026-12-22T22:53:18.914985+00:00"
+      "last_seen": "2026-12-23T03:12:34.507236+00:00"
     },
     {
       "id": "c6a2c2aef1af",
@@ -301,7 +286,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:14.744843+00:00",
-      "last_seen": "2026-12-22T22:53:34.949725+00:00"
+      "last_seen": "2026-12-23T03:12:50.285909+00:00"
     },
     {
       "id": "e9895f4d7976",
@@ -316,7 +301,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:44:58.116829+00:00",
-      "last_seen": "2026-12-22T22:48:32.506588+00:00"
+      "last_seen": "2026-12-23T03:07:47.415396+00:00"
     },
     {
       "id": "518fdda94d62",
@@ -331,22 +316,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:31.615528+00:00",
-      "last_seen": "2026-12-22T22:53:51.014671+00:00"
-    },
-    {
-      "id": "3ad297731748",
-      "brand": "Outdoor Research",
-      "category": "outerwear",
-      "deal_type": "clearance",
-      "description": "Up to 60% off \u2014 Men's SuperStrand XT Hoodie, Women's SuperStrand XT Hoodie + 114 more",
-      "discount": "Up to 60% off",
-      "code": null,
-      "url": "https://www.outdoorresearch.com/collections/sale",
-      "source_url": "https://www.outdoorresearch.com/collections/sale/products.json?limit=250",
-      "hot": true,
-      "pulse": false,
-      "first_seen": "2026-12-22T18:03:24.069475+00:00",
-      "last_seen": "2026-12-22T22:54:13.162199+00:00"
+      "last_seen": "2026-12-23T03:13:06.378396+00:00"
     },
     {
       "id": "b0151e4540ba",
@@ -361,7 +331,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:51.115151+00:00",
-      "last_seen": "2026-12-22T22:52:14.960807+00:00"
+      "last_seen": "2026-12-23T03:11:30.323287+00:00"
     },
     {
       "id": "810cc31ce1ec",
@@ -376,7 +346,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:24.950717+00:00",
-      "last_seen": "2026-12-22T22:46:57.274281+00:00"
+      "last_seen": "2026-12-23T03:06:12.205861+00:00"
     },
     {
       "id": "c9b16f900293",
@@ -391,7 +361,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-04T04:59:30.785119+00:00",
-      "last_seen": "2026-12-22T22:47:29.130573+00:00"
+      "last_seen": "2026-12-23T03:06:44.025288+00:00"
     },
     {
       "id": "da6203343c51",
@@ -406,7 +376,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:33.712547+00:00",
-      "last_seen": "2026-12-22T22:51:58.553352+00:00"
+      "last_seen": "2026-12-23T03:11:13.992663+00:00"
     },
     {
       "id": "f073230a6362",
@@ -421,7 +391,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-31T13:23:04.695823+00:00",
-      "last_seen": "2026-12-22T22:50:07.345187+00:00"
+      "last_seen": "2026-12-23T03:09:22.601177+00:00"
     },
     {
       "id": "0943e69a362c",
@@ -436,7 +406,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-15T08:25:04.234999+00:00",
-      "last_seen": "2026-12-22T22:54:14.616240+00:00"
+      "last_seen": "2026-12-23T03:13:30.512246+00:00"
     },
     {
       "id": "2618feb52e08",
@@ -451,7 +421,22 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:48.391357+00:00",
-      "last_seen": "2026-12-22T22:54:07.165299+00:00"
+      "last_seen": "2026-12-23T03:13:22.419499+00:00"
+    },
+    {
+      "id": "336f680b7961",
+      "brand": "Smith Optics",
+      "category": "goggles",
+      "deal_type": "clearance",
+      "description": "Unlock 30% Off Prescription Eyewear Limited-Time: Free Gift with Orders $275+ New Athlete Collab Goggles Just Dropped",
+      "discount": "40% off",
+      "code": null,
+      "url": "https://www.smithoptics.com/en-us/sale/",
+      "source_url": "https://www.smithoptics.com/en-us/sale/",
+      "hot": true,
+      "pulse": false,
+      "first_seen": "2026-12-22T22:54:21.558328+00:00",
+      "last_seen": "2026-12-23T03:13:37.640496+00:00"
     },
     {
       "id": "aaeae822d5a7",
@@ -466,7 +451,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-12T18:43:29.890489+00:00",
-      "last_seen": "2026-12-22T22:52:31.108390+00:00"
+      "last_seen": "2026-12-23T03:11:46.401184+00:00"
     },
     {
       "id": "3a36eecc06f3",
@@ -481,7 +466,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:01.101139+00:00",
-      "last_seen": "2026-12-22T22:51:26.651783+00:00"
+      "last_seen": "2026-12-23T03:10:42.140737+00:00"
     },
     {
       "id": "f7b1e198cbf8",
@@ -496,7 +481,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-09T10:08:13.311855+00:00",
-      "last_seen": "2026-12-22T22:48:48.346773+00:00"
+      "last_seen": "2026-12-23T03:08:03.243027+00:00"
     },
     {
       "id": "5f2c2bd0863c",
@@ -511,7 +496,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-03-26T14:44:37.132967+00:00",
-      "last_seen": "2026-12-22T22:54:20.059609+00:00"
+      "last_seen": "2026-12-23T03:13:36.097399+00:00"
     },
     {
       "id": "618c64b215e6",
@@ -526,7 +511,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-06-25T09:27:46.420200+00:00",
-      "last_seen": "2026-12-22T22:54:12.127593+00:00"
+      "last_seen": "2026-12-23T03:13:27.905890+00:00"
     },
     {
       "id": "9a8d835774a2",
@@ -541,7 +526,22 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-12-10T15:10:54.335495+00:00",
-      "last_seen": "2026-12-22T22:54:07.706227+00:00"
+      "last_seen": "2026-12-23T03:13:22.964593+00:00"
+    },
+    {
+      "id": "03140acfba1a",
+      "brand": "Mons Royale",
+      "category": "accessories",
+      "deal_type": "active",
+      "description": "Sale \u2014 Diversion Merino Bike Jersey Long Sleeve - Grunge / Black | Women's Bike Jersey, Icon Merino T-Shirt - Rock Leopard | Wo...",
+      "discount": "Sale",
+      "code": null,
+      "url": "https://www.monsroyale.com/collections/sale",
+      "source_url": "https://www.monsroyale.com/collections/sale/products.json?limit=250",
+      "hot": false,
+      "pulse": false,
+      "first_seen": "2026-12-22T22:54:13.715944+00:00",
+      "last_seen": "2026-12-23T03:13:29.591083+00:00"
     },
     {
       "id": "afe17df9ca9d",
@@ -556,7 +556,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-27T17:22:14.784377+00:00",
-      "last_seen": "2026-12-22T22:54:08.280616+00:00"
+      "last_seen": "2026-12-23T03:13:23.550131+00:00"
     },
     {
       "id": "aa4657c80004",
@@ -571,7 +571,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-07-09T23:17:59.038363+00:00",
-      "last_seen": "2026-12-22T22:54:18.706730+00:00"
+      "last_seen": "2026-12-23T03:13:34.986891+00:00"
     }
   ]
 }
