@@ -1,22 +1,52 @@
 {
-  "generated_at": "2026-12-24T19:32:16.623168+00:00",
+  "generated_at": "2026-12-25T00:02:47.230259+00:00",
   "deal_count": 38,
   "brands_scanned": 49,
   "deals": [
     {
-      "id": "caa086ea7f09",
+      "id": "b7d12bcaaaf9",
+      "brand": "Dakine",
+      "category": "accessories",
+      "deal_type": "clearance",
+      "description": "Up to 50% off \u2014 Heli Pro Backpack 24L - Spice, Procomp 6' X 3/16\" Surf Leash + 116 more",
+      "discount": "Up to 50% off",
+      "code": null,
+      "url": "https://www.dakine.com/collections/sale",
+      "source_url": "https://www.dakine.com/collections/sale/products.json?limit=250",
+      "hot": true,
+      "pulse": true,
+      "first_seen": "2026-12-25T00:02:26.941370+00:00",
+      "last_seen": "2026-12-25T00:02:26.941370+00:00"
+    },
+    {
+      "id": "336f680b7961",
+      "brand": "Smith Optics",
+      "category": "goggles",
+      "deal_type": "clearance",
+      "description": "Unlock 30% Off Prescription Eyewear Limited-Time: Free Gift with Orders $275+ New Athlete Collab Goggles Just Dropped",
+      "discount": "30% off",
+      "code": null,
+      "url": "https://www.smithoptics.com/en-us/sale/",
+      "source_url": "https://www.smithoptics.com/en-us/sale/",
+      "hot": true,
+      "pulse": true,
+      "first_seen": "2026-12-25T00:02:40.786328+00:00",
+      "last_seen": "2026-12-25T00:02:40.786328+00:00"
+    },
+    {
+      "id": "ef97ed7ea21a",
       "brand": "Mons Royale",
       "category": "accessories",
       "deal_type": "active",
-      "description": "Sale \u2014 Icon Merino T-Shirt - Rock Camo | Men's T-Shirt, Larker Merino Bucket Hat - Natures Odyssey | Unisex Hat + 3 more",
+      "description": "Sale \u2014 Canyon Merino Insulated Hooded Jacket - Goblin Blue | Men's Jacket, Yonder Merino Organic Cotton T-Shirt - Mocha | Men's...",
       "discount": "Sale",
       "code": null,
       "url": "https://www.monsroyale.com/collections/sale",
       "source_url": "https://www.monsroyale.com/collections/sale/products.json?limit=250",
       "hot": false,
       "pulse": true,
-      "first_seen": "2026-12-24T19:32:03.485003+00:00",
-      "last_seen": "2026-12-24T19:32:03.485003+00:00"
+      "first_seen": "2026-12-25T00:02:32.285551+00:00",
+      "last_seen": "2026-12-25T00:02:32.285551+00:00"
     },
     {
       "id": "bfd3f418967f",
@@ -31,7 +61,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:14.027228+00:00",
-      "last_seen": "2026-12-24T19:25:36.811849+00:00"
+      "last_seen": "2026-12-24T23:56:04.539997+00:00"
     },
     {
       "id": "dcaa956866c1",
@@ -46,7 +76,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:08.597028+00:00",
-      "last_seen": "2026-12-24T19:24:33.650106+00:00"
+      "last_seen": "2026-12-24T23:55:01.303431+00:00"
     },
     {
       "id": "1ffb7e64f171",
@@ -61,7 +91,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:46.738483+00:00",
-      "last_seen": "2026-12-24T19:26:08.273259+00:00"
+      "last_seen": "2026-12-24T23:56:36.047347+00:00"
     },
     {
       "id": "fec0c19b045a",
@@ -76,7 +106,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:12.944299+00:00",
-      "last_seen": "2026-12-24T19:28:29.924139+00:00"
+      "last_seen": "2026-12-24T23:58:58.229964+00:00"
     },
     {
       "id": "3b5153e49986",
@@ -91,7 +121,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-08T01:36:09.924724+00:00",
-      "last_seen": "2026-12-24T19:32:14.437596+00:00"
+      "last_seen": "2026-12-25T00:02:44.842117+00:00"
     },
     {
       "id": "cb5a2235cc0d",
@@ -106,22 +136,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:29.148883+00:00",
-      "last_seen": "2026-12-24T19:28:45.660065+00:00"
-    },
-    {
-      "id": "8696f7411f89",
-      "brand": "Dakine",
-      "category": "accessories",
-      "deal_type": "clearance",
-      "description": "Up to 50% off \u2014 Procomp 6' X 3/16\" Surf Leash, Heli Pro Backpack 24L - Spice + 117 more",
-      "discount": "Up to 50% off",
-      "code": null,
-      "url": "https://www.dakine.com/collections/sale",
-      "source_url": "https://www.dakine.com/collections/sale/products.json?limit=250",
-      "hot": true,
-      "pulse": false,
-      "first_seen": "2026-12-24T05:06:37.519980+00:00",
-      "last_seen": "2026-12-24T19:31:58.240750+00:00"
+      "last_seen": "2026-12-24T23:59:14.013840+00:00"
     },
     {
       "id": "4b1a954b21f4",
@@ -136,7 +151,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:18.302024+00:00",
-      "last_seen": "2026-12-24T19:27:42.575764+00:00"
+      "last_seen": "2026-12-24T23:58:10.602324+00:00"
     },
     {
       "id": "99b45387b311",
@@ -151,7 +166,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:30.143770+00:00",
-      "last_seen": "2026-12-24T19:26:55.451449+00:00"
+      "last_seen": "2026-12-24T23:57:23.352790+00:00"
     },
     {
       "id": "39f3beddde93",
@@ -166,7 +181,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:46.236647+00:00",
-      "last_seen": "2026-12-24T19:27:11.222903+00:00"
+      "last_seen": "2026-12-24T23:57:39.100470+00:00"
     },
     {
       "id": "3d7acab28a86",
@@ -181,7 +196,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:02.292592+00:00",
-      "last_seen": "2026-12-24T19:27:26.914996+00:00"
+      "last_seen": "2026-12-24T23:57:54.878215+00:00"
     },
     {
       "id": "e1c37fd7688c",
@@ -196,7 +211,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:25.288835+00:00",
-      "last_seen": "2026-12-24T19:30:37.137516+00:00"
+      "last_seen": "2026-12-25T00:01:05.587066+00:00"
     },
     {
       "id": "a3e321490a7d",
@@ -211,7 +226,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:41.123886+00:00",
-      "last_seen": "2026-12-24T19:25:05.214908+00:00"
+      "last_seen": "2026-12-24T23:55:32.946735+00:00"
     },
     {
       "id": "32c0577ba7b0",
@@ -226,7 +241,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:17.434647+00:00",
-      "last_seen": "2026-12-24T19:29:32.946498+00:00"
+      "last_seen": "2026-12-25T00:00:01.396762+00:00"
     },
     {
       "id": "fe56f525dbf7",
@@ -241,7 +256,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:30.261442+00:00",
-      "last_seen": "2026-12-24T19:25:52.524992+00:00"
+      "last_seen": "2026-12-24T23:56:20.297626+00:00"
     },
     {
       "id": "3a28943eac43",
@@ -256,7 +271,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:41.583440+00:00",
-      "last_seen": "2026-12-24T19:30:52.913527+00:00"
+      "last_seen": "2026-12-25T00:01:21.337584+00:00"
     },
     {
       "id": "3f593271fb4b",
@@ -271,7 +286,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-06T05:10:11.780080+00:00",
-      "last_seen": "2026-12-24T19:31:08.696155+00:00"
+      "last_seen": "2026-12-25T00:01:37.200275+00:00"
     },
     {
       "id": "c6a2c2aef1af",
@@ -286,7 +301,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:14.744843+00:00",
-      "last_seen": "2026-12-24T19:31:24.618950+00:00"
+      "last_seen": "2026-12-25T00:01:53.155027+00:00"
     },
     {
       "id": "e9895f4d7976",
@@ -301,7 +316,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:44:58.116829+00:00",
-      "last_seen": "2026-12-24T19:26:23.971980+00:00"
+      "last_seen": "2026-12-24T23:56:51.769298+00:00"
     },
     {
       "id": "518fdda94d62",
@@ -316,7 +331,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:31.615528+00:00",
-      "last_seen": "2026-12-24T19:31:40.558621+00:00"
+      "last_seen": "2026-12-25T00:02:09.224390+00:00"
     },
     {
       "id": "23941e62223b",
@@ -331,7 +346,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-23T03:13:28.853129+00:00",
-      "last_seen": "2026-12-24T19:32:02.904515+00:00"
+      "last_seen": "2026-12-25T00:02:31.474642+00:00"
     },
     {
       "id": "b0151e4540ba",
@@ -346,7 +361,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:51.115151+00:00",
-      "last_seen": "2026-12-24T19:30:05.038778+00:00"
+      "last_seen": "2026-12-25T00:00:33.443975+00:00"
     },
     {
       "id": "810cc31ce1ec",
@@ -361,7 +376,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:24.950717+00:00",
-      "last_seen": "2026-12-24T19:24:49.391525+00:00"
+      "last_seen": "2026-12-24T23:55:17.107511+00:00"
     },
     {
       "id": "c9b16f900293",
@@ -376,7 +391,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-04T04:59:30.785119+00:00",
-      "last_seen": "2026-12-24T19:25:20.983782+00:00"
+      "last_seen": "2026-12-24T23:55:48.711392+00:00"
     },
     {
       "id": "da6203343c51",
@@ -391,7 +406,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:33.712547+00:00",
-      "last_seen": "2026-12-24T19:29:48.720520+00:00"
+      "last_seen": "2026-12-25T00:00:17.194553+00:00"
     },
     {
       "id": "f073230a6362",
@@ -406,7 +421,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-31T13:23:04.695823+00:00",
-      "last_seen": "2026-12-24T19:27:58.260655+00:00"
+      "last_seen": "2026-12-24T23:58:26.463897+00:00"
     },
     {
       "id": "0943e69a362c",
@@ -421,7 +436,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-15T08:25:04.234999+00:00",
-      "last_seen": "2026-12-24T19:32:04.324923+00:00"
+      "last_seen": "2026-12-25T00:02:33.064561+00:00"
     },
     {
       "id": "2618feb52e08",
@@ -436,22 +451,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:48.391357+00:00",
-      "last_seen": "2026-12-24T19:31:56.579542+00:00"
-    },
-    {
-      "id": "affae70f2926",
-      "brand": "Smith Optics",
-      "category": "goggles",
-      "deal_type": "clearance",
-      "description": "Unlock 30% Off Prescription Eyewear New Athlete Collab Goggles Just Dropped",
-      "discount": "30% off",
-      "code": null,
-      "url": "https://www.smithoptics.com/en-us/sale/",
-      "source_url": "https://www.smithoptics.com/en-us/sale/",
-      "hot": true,
-      "pulse": false,
-      "first_seen": "2026-12-24T12:24:40.577649+00:00",
-      "last_seen": "2026-12-24T19:32:10.599107+00:00"
+      "last_seen": "2026-12-25T00:02:25.309340+00:00"
     },
     {
       "id": "aaeae822d5a7",
@@ -466,7 +466,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-12T18:43:29.890489+00:00",
-      "last_seen": "2026-12-24T19:30:21.064345+00:00"
+      "last_seen": "2026-12-25T00:00:49.476469+00:00"
     },
     {
       "id": "3a36eecc06f3",
@@ -481,7 +481,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:01.101139+00:00",
-      "last_seen": "2026-12-24T19:29:17.239756+00:00"
+      "last_seen": "2026-12-24T23:59:45.593526+00:00"
     },
     {
       "id": "f7b1e198cbf8",
@@ -496,7 +496,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-09T10:08:13.311855+00:00",
-      "last_seen": "2026-12-24T19:26:39.749471+00:00"
+      "last_seen": "2026-12-24T23:57:07.580160+00:00"
     },
     {
       "id": "5f2c2bd0863c",
@@ -511,7 +511,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-03-26T14:44:37.132967+00:00",
-      "last_seen": "2026-12-24T19:32:09.513250+00:00"
+      "last_seen": "2026-12-25T00:02:39.296998+00:00"
     },
     {
       "id": "618c64b215e6",
@@ -526,7 +526,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-06-25T09:27:46.420200+00:00",
-      "last_seen": "2026-12-24T19:32:02.000924+00:00"
+      "last_seen": "2026-12-25T00:02:30.471588+00:00"
     },
     {
       "id": "9a8d835774a2",
@@ -541,7 +541,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-12-10T15:10:54.335495+00:00",
-      "last_seen": "2026-12-24T19:31:57.138633+00:00"
+      "last_seen": "2026-12-25T00:02:25.822294+00:00"
     },
     {
       "id": "afe17df9ca9d",
@@ -556,7 +556,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-27T17:22:14.784377+00:00",
-      "last_seen": "2026-12-24T19:31:57.658493+00:00"
+      "last_seen": "2026-12-25T00:02:26.335520+00:00"
     },
     {
       "id": "aa4657c80004",
@@ -571,7 +571,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-07-09T23:17:59.038363+00:00",
-      "last_seen": "2026-12-24T19:32:08.359348+00:00"
+      "last_seen": "2026-12-25T00:02:38.006572+00:00"
     }
   ]
 }
