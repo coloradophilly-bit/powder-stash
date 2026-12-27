@@ -1,52 +1,37 @@
 {
-  "generated_at": "2026-12-27T16:01:01.721361+00:00",
+  "generated_at": "2026-12-27T20:30:37.723089+00:00",
   "deal_count": 38,
   "brands_scanned": 49,
   "deals": [
     {
-      "id": "1d7836bcfbb2",
-      "brand": "Dakine",
-      "category": "accessories",
+      "id": "16d45cd034cb",
+      "brand": "Outdoor Research",
+      "category": "outerwear",
       "deal_type": "clearance",
-      "description": "Up to 50% off \u2014 Heli Pro Backpack 24L - Spice, Mission Pro Backpack 32L - Rubber + 114 more",
-      "discount": "Up to 50% off",
+      "description": "Up to 60% off \u2014 Men's SuperStrand XT Hoodie, Women's SuperStrand XT Hoodie + 111 more",
+      "discount": "Up to 60% off",
       "code": null,
-      "url": "https://www.dakine.com/collections/sale",
-      "source_url": "https://www.dakine.com/collections/sale/products.json?limit=250",
+      "url": "https://www.outdoorresearch.com/collections/sale",
+      "source_url": "https://www.outdoorresearch.com/collections/sale/products.json?limit=250",
       "hot": true,
       "pulse": true,
-      "first_seen": "2026-12-27T16:00:03.951057+00:00",
-      "last_seen": "2026-12-27T16:00:03.951057+00:00"
+      "first_seen": "2026-12-27T20:30:22.469719+00:00",
+      "last_seen": "2026-12-27T20:30:22.469719+00:00"
     },
     {
-      "id": "0791e8704391",
-      "brand": "Smith Optics",
-      "category": "goggles",
-      "deal_type": "clearance",
-      "description": "Unlock 30% Off Prescription Eyewear The Warehouse Is Open Pay With Your FSA/HSA",
-      "discount": "40% off",
-      "code": null,
-      "url": "https://www.smithoptics.com/en-us/sale/",
-      "source_url": "https://www.smithoptics.com/en-us/sale/",
-      "hot": true,
-      "pulse": true,
-      "first_seen": "2026-12-27T16:00:56.000691+00:00",
-      "last_seen": "2026-12-27T16:00:56.000691+00:00"
-    },
-    {
-      "id": "282a0fa32a75",
+      "id": "a6cf2d376cbd",
       "brand": "Mons Royale",
       "category": "accessories",
       "deal_type": "active",
-      "description": "Sale \u2014 Yonder Merino Organic Cotton T-Shirt - Mocha | Women's T-Shirt, Canyon Merino Insulated Hooded Jacket - Goblin Blue | Me...",
+      "description": "Sale \u2014 Double Up Merino Neckwarmer - Canyon Rose | Unisex Neckwarmer, Roam 6 Panel Cap - Vintage Black | Unisex Cap + 3 more",
       "discount": "Sale",
       "code": null,
       "url": "https://www.monsroyale.com/collections/sale",
       "source_url": "https://www.monsroyale.com/collections/sale/products.json?limit=250",
       "hot": false,
       "pulse": true,
-      "first_seen": "2026-12-27T16:00:48.449198+00:00",
-      "last_seen": "2026-12-27T16:00:48.449198+00:00"
+      "first_seen": "2026-12-27T20:30:23.283394+00:00",
+      "last_seen": "2026-12-27T20:30:23.283394+00:00"
     },
     {
       "id": "bfd3f418967f",
@@ -61,7 +46,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:14.027228+00:00",
-      "last_seen": "2026-12-27T15:53:42.452173+00:00"
+      "last_seen": "2026-12-27T20:23:53.288982+00:00"
     },
     {
       "id": "dcaa956866c1",
@@ -76,7 +61,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:08.597028+00:00",
-      "last_seen": "2026-12-27T15:52:39.252600+00:00"
+      "last_seen": "2026-12-27T20:22:50.224102+00:00"
     },
     {
       "id": "1ffb7e64f171",
@@ -91,7 +76,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:46.738483+00:00",
-      "last_seen": "2026-12-27T15:54:13.894715+00:00"
+      "last_seen": "2026-12-27T20:24:24.848752+00:00"
     },
     {
       "id": "fec0c19b045a",
@@ -106,7 +91,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:12.944299+00:00",
-      "last_seen": "2026-12-27T15:56:35.829757+00:00"
+      "last_seen": "2026-12-27T20:26:46.887645+00:00"
     },
     {
       "id": "3b5153e49986",
@@ -121,7 +106,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-08T01:36:09.924724+00:00",
-      "last_seen": "2026-12-27T16:00:59.529035+00:00"
+      "last_seen": "2026-12-27T20:30:35.130023+00:00"
     },
     {
       "id": "cb5a2235cc0d",
@@ -136,7 +121,22 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:29.148883+00:00",
-      "last_seen": "2026-12-27T15:56:51.530543+00:00"
+      "last_seen": "2026-12-27T20:27:02.641031+00:00"
+    },
+    {
+      "id": "1d7836bcfbb2",
+      "brand": "Dakine",
+      "category": "accessories",
+      "deal_type": "clearance",
+      "description": "Up to 50% off \u2014 Heli Pro Backpack 24L - Spice, Mission Pro Backpack 32L - Rubber + 114 more",
+      "discount": "Up to 50% off",
+      "code": null,
+      "url": "https://www.dakine.com/collections/sale",
+      "source_url": "https://www.dakine.com/collections/sale/products.json?limit=250",
+      "hot": true,
+      "pulse": false,
+      "first_seen": "2026-12-27T16:00:03.951057+00:00",
+      "last_seen": "2026-12-27T20:30:18.006854+00:00"
     },
     {
       "id": "4b1a954b21f4",
@@ -151,7 +151,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:18.302024+00:00",
-      "last_seen": "2026-12-27T15:55:48.254660+00:00"
+      "last_seen": "2026-12-27T20:25:59.229986+00:00"
     },
     {
       "id": "99b45387b311",
@@ -166,7 +166,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:30.143770+00:00",
-      "last_seen": "2026-12-27T15:55:01.091434+00:00"
+      "last_seen": "2026-12-27T20:25:12.071726+00:00"
     },
     {
       "id": "39f3beddde93",
@@ -181,7 +181,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:46.236647+00:00",
-      "last_seen": "2026-12-27T15:55:16.808554+00:00"
+      "last_seen": "2026-12-27T20:25:27.769801+00:00"
     },
     {
       "id": "3d7acab28a86",
@@ -196,7 +196,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:02.292592+00:00",
-      "last_seen": "2026-12-27T15:55:32.588823+00:00"
+      "last_seen": "2026-12-27T20:25:43.511914+00:00"
     },
     {
       "id": "e1c37fd7688c",
@@ -211,7 +211,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:25.288835+00:00",
-      "last_seen": "2026-12-27T15:58:42.787855+00:00"
+      "last_seen": "2026-12-27T20:28:54.128206+00:00"
     },
     {
       "id": "a3e321490a7d",
@@ -226,7 +226,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:41.123886+00:00",
-      "last_seen": "2026-12-27T15:53:10.810941+00:00"
+      "last_seen": "2026-12-27T20:23:21.690936+00:00"
     },
     {
       "id": "32c0577ba7b0",
@@ -241,7 +241,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:17.434647+00:00",
-      "last_seen": "2026-12-27T15:57:38.638690+00:00"
+      "last_seen": "2026-12-27T20:27:49.954931+00:00"
     },
     {
       "id": "fe56f525dbf7",
@@ -256,7 +256,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:30.261442+00:00",
-      "last_seen": "2026-12-27T15:53:58.148975+00:00"
+      "last_seen": "2026-12-27T20:24:09.049398+00:00"
     },
     {
       "id": "3a28943eac43",
@@ -271,7 +271,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:41.583440+00:00",
-      "last_seen": "2026-12-27T15:58:58.587994+00:00"
+      "last_seen": "2026-12-27T20:29:12.675464+00:00"
     },
     {
       "id": "3f593271fb4b",
@@ -286,7 +286,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-06T05:10:11.780080+00:00",
-      "last_seen": "2026-12-27T15:59:14.427323+00:00"
+      "last_seen": "2026-12-27T20:29:28.453446+00:00"
     },
     {
       "id": "c6a2c2aef1af",
@@ -301,7 +301,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:14.744843+00:00",
-      "last_seen": "2026-12-27T15:59:30.409391+00:00"
+      "last_seen": "2026-12-27T20:29:44.375440+00:00"
     },
     {
       "id": "e9895f4d7976",
@@ -316,7 +316,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:44:58.116829+00:00",
-      "last_seen": "2026-12-27T15:54:29.601295+00:00"
+      "last_seen": "2026-12-27T20:24:40.630746+00:00"
     },
     {
       "id": "518fdda94d62",
@@ -331,22 +331,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:31.615528+00:00",
-      "last_seen": "2026-12-27T15:59:46.353320+00:00"
-    },
-    {
-      "id": "041876f1c593",
-      "brand": "Outdoor Research",
-      "category": "outerwear",
-      "deal_type": "clearance",
-      "description": "Up to 60% off \u2014 Men's SuperStrand XT Hoodie, Women's SuperStrand XT Hoodie + 112 more",
-      "discount": "Up to 60% off",
-      "code": null,
-      "url": "https://www.outdoorresearch.com/collections/sale",
-      "source_url": "https://www.outdoorresearch.com/collections/sale/products.json?limit=250",
-      "hot": true,
-      "pulse": false,
-      "first_seen": "2026-12-26T21:32:54.714041+00:00",
-      "last_seen": "2026-12-27T16:00:47.854412+00:00"
+      "last_seen": "2026-12-27T20:30:00.352665+00:00"
     },
     {
       "id": "b0151e4540ba",
@@ -361,7 +346,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:51.115151+00:00",
-      "last_seen": "2026-12-27T15:58:10.639545+00:00"
+      "last_seen": "2026-12-27T20:28:22.093405+00:00"
     },
     {
       "id": "810cc31ce1ec",
@@ -376,7 +361,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:24.950717+00:00",
-      "last_seen": "2026-12-27T15:52:55.001957+00:00"
+      "last_seen": "2026-12-27T20:23:05.933676+00:00"
     },
     {
       "id": "c9b16f900293",
@@ -391,7 +376,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-04T04:59:30.785119+00:00",
-      "last_seen": "2026-12-27T15:53:26.609073+00:00"
+      "last_seen": "2026-12-27T20:23:37.516136+00:00"
     },
     {
       "id": "da6203343c51",
@@ -406,7 +391,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:33.712547+00:00",
-      "last_seen": "2026-12-27T15:57:54.425561+00:00"
+      "last_seen": "2026-12-27T20:28:05.782611+00:00"
     },
     {
       "id": "f073230a6362",
@@ -421,7 +406,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-31T13:23:04.695823+00:00",
-      "last_seen": "2026-12-27T15:56:04.125418+00:00"
+      "last_seen": "2026-12-27T20:26:15.016186+00:00"
     },
     {
       "id": "0943e69a362c",
@@ -436,7 +421,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-15T08:25:04.234999+00:00",
-      "last_seen": "2026-12-27T16:00:49.250273+00:00"
+      "last_seen": "2026-12-27T20:30:24.065885+00:00"
     },
     {
       "id": "2618feb52e08",
@@ -451,7 +436,22 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:48.391357+00:00",
-      "last_seen": "2026-12-27T16:00:02.300305+00:00"
+      "last_seen": "2026-12-27T20:30:16.365335+00:00"
+    },
+    {
+      "id": "0791e8704391",
+      "brand": "Smith Optics",
+      "category": "goggles",
+      "deal_type": "clearance",
+      "description": "Unlock 30% Off Prescription Eyewear The Warehouse Is Open Pay With Your FSA/HSA",
+      "discount": "40% off",
+      "code": null,
+      "url": "https://www.smithoptics.com/en-us/sale/",
+      "source_url": "https://www.smithoptics.com/en-us/sale/",
+      "hot": true,
+      "pulse": false,
+      "first_seen": "2026-12-27T16:00:56.000691+00:00",
+      "last_seen": "2026-12-27T20:30:31.198994+00:00"
     },
     {
       "id": "aaeae822d5a7",
@@ -466,7 +466,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-12T18:43:29.890489+00:00",
-      "last_seen": "2026-12-27T15:58:26.677914+00:00"
+      "last_seen": "2026-12-27T20:28:38.081153+00:00"
     },
     {
       "id": "3a36eecc06f3",
@@ -481,7 +481,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:01.101139+00:00",
-      "last_seen": "2026-12-27T15:57:22.915714+00:00"
+      "last_seen": "2026-12-27T20:27:34.230864+00:00"
     },
     {
       "id": "f7b1e198cbf8",
@@ -496,7 +496,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-09T10:08:13.311855+00:00",
-      "last_seen": "2026-12-27T15:54:45.351498+00:00"
+      "last_seen": "2026-12-27T20:24:56.327375+00:00"
     },
     {
       "id": "5f2c2bd0863c",
@@ -511,7 +511,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-03-26T14:44:37.132967+00:00",
-      "last_seen": "2026-12-27T16:00:54.680343+00:00"
+      "last_seen": "2026-12-27T20:30:29.712338+00:00"
     },
     {
       "id": "618c64b215e6",
@@ -526,7 +526,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-06-25T09:27:46.420200+00:00",
-      "last_seen": "2026-12-27T16:00:46.942387+00:00"
+      "last_seen": "2026-12-27T20:30:21.576613+00:00"
     },
     {
       "id": "9a8d835774a2",
@@ -541,7 +541,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-12-10T15:10:54.335495+00:00",
-      "last_seen": "2026-12-27T16:00:02.808459+00:00"
+      "last_seen": "2026-12-27T20:30:16.877166+00:00"
     },
     {
       "id": "afe17df9ca9d",
@@ -556,7 +556,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-27T17:22:14.784377+00:00",
-      "last_seen": "2026-12-27T16:00:03.384702+00:00"
+      "last_seen": "2026-12-27T20:30:17.396071+00:00"
     },
     {
       "id": "aa4657c80004",
@@ -571,7 +571,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-07-09T23:17:59.038363+00:00",
-      "last_seen": "2026-12-27T16:00:53.494822+00:00"
+      "last_seen": "2026-12-27T20:30:28.360396+00:00"
     }
   ]
 }
