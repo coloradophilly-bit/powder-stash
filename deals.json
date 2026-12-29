@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-29T02:18:07.815474+00:00",
+  "generated_at": "2026-12-29T10:35:32.981066+00:00",
   "deal_count": 38,
   "brands_scanned": 49,
   "deals": [
     {
-      "id": "7e843e4f987f",
-      "brand": "Smartwool",
-      "category": "accessories",
-      "deal_type": "clearance",
-      "description": "Up to 54% off \u2014 Women's Everyday Margarita Crew Socks, Women's Everyday Floral Crew Socks + 61 more",
-      "discount": "Up to 54% off",
+      "id": "803928c370ba",
+      "brand": "Jones Snowboards",
+      "category": "snowboard",
+      "deal_type": "active",
+      "description": "Sale \u2014 Women's Flagship Snowboard 2025, Mountain Surfer Snowboard 2025 + 3 more",
+      "discount": "Sale",
       "code": null,
-      "url": "https://www.smartwool.com/collections/sale",
-      "source_url": "https://www.smartwool.com/collections/sale/products.json?limit=250",
-      "hot": true,
+      "url": "https://www.jonessnowboards.com/collections/sale",
+      "source_url": "https://www.jonessnowboards.com/collections/sale/products.json?limit=250",
+      "hot": false,
       "pulse": true,
-      "first_seen": "2026-12-29T02:17:52.506195+00:00",
-      "last_seen": "2026-12-29T02:17:52.506195+00:00"
+      "first_seen": "2026-12-29T10:35:13.766227+00:00",
+      "last_seen": "2026-12-29T10:35:13.766227+00:00"
     },
     {
-      "id": "85c49d5288f0",
+      "id": "37cebb478124",
       "brand": "Mons Royale",
       "category": "accessories",
       "deal_type": "active",
-      "description": "Sale \u2014 Escapade Shorts - Dark Olive | Men's Shorts, Larker Merino Bucket Hat - Natures Odyssey | Unisex Hat + 3 more",
+      "description": "Sale \u2014 Icon Merino T-Shirt - Rock Leopard | Women's T-Shirt, Quad Merino Fleece Jacket - Sable | Women's Jacket + 3 more",
       "discount": "Sale",
       "code": null,
       "url": "https://www.monsroyale.com/collections/sale",
       "source_url": "https://www.monsroyale.com/collections/sale/products.json?limit=250",
       "hot": false,
       "pulse": true,
-      "first_seen": "2026-12-29T02:17:51.556798+00:00",
-      "last_seen": "2026-12-29T02:17:51.556798+00:00"
+      "first_seen": "2026-12-29T10:35:19.477199+00:00",
+      "last_seen": "2026-12-29T10:35:19.477199+00:00"
     },
     {
       "id": "bfd3f418967f",
@@ -46,7 +46,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:14.027228+00:00",
-      "last_seen": "2026-12-29T02:11:19.077089+00:00"
+      "last_seen": "2026-12-29T10:28:53.681776+00:00"
     },
     {
       "id": "dcaa956866c1",
@@ -61,7 +61,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:08.597028+00:00",
-      "last_seen": "2026-12-29T02:10:14.980468+00:00"
+      "last_seen": "2026-12-29T10:27:50.708959+00:00"
     },
     {
       "id": "1ffb7e64f171",
@@ -76,7 +76,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:46.738483+00:00",
-      "last_seen": "2026-12-29T02:11:50.796293+00:00"
+      "last_seen": "2026-12-29T10:29:25.086437+00:00"
     },
     {
       "id": "fec0c19b045a",
@@ -91,7 +91,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:12.944299+00:00",
-      "last_seen": "2026-12-29T02:14:13.878586+00:00"
+      "last_seen": "2026-12-29T10:31:46.948109+00:00"
     },
     {
       "id": "3b5153e49986",
@@ -106,7 +106,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-08T01:36:09.924724+00:00",
-      "last_seen": "2026-12-29T02:18:05.396647+00:00"
+      "last_seen": "2026-12-29T10:35:30.768091+00:00"
     },
     {
       "id": "cb5a2235cc0d",
@@ -121,7 +121,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:29.148883+00:00",
-      "last_seen": "2026-12-29T02:14:29.805659+00:00"
+      "last_seen": "2026-12-29T10:32:02.705568+00:00"
     },
     {
       "id": "1d7836bcfbb2",
@@ -136,7 +136,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-27T16:00:03.951057+00:00",
-      "last_seen": "2026-12-29T02:17:44.589891+00:00"
+      "last_seen": "2026-12-29T10:35:14.829058+00:00"
     },
     {
       "id": "4b1a954b21f4",
@@ -151,7 +151,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:18.302024+00:00",
-      "last_seen": "2026-12-29T02:13:26.179587+00:00"
+      "last_seen": "2026-12-29T10:30:59.430807+00:00"
     },
     {
       "id": "99b45387b311",
@@ -166,7 +166,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:30.143770+00:00",
-      "last_seen": "2026-12-29T02:12:38.403621+00:00"
+      "last_seen": "2026-12-29T10:30:12.245610+00:00"
     },
     {
       "id": "39f3beddde93",
@@ -181,7 +181,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:46.236647+00:00",
-      "last_seen": "2026-12-29T02:12:54.362115+00:00"
+      "last_seen": "2026-12-29T10:30:28.003082+00:00"
     },
     {
       "id": "3d7acab28a86",
@@ -196,7 +196,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:02.292592+00:00",
-      "last_seen": "2026-12-29T02:13:10.333446+00:00"
+      "last_seen": "2026-12-29T10:30:43.758630+00:00"
     },
     {
       "id": "e1c37fd7688c",
@@ -211,7 +211,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:25.288835+00:00",
-      "last_seen": "2026-12-29T02:16:22.182556+00:00"
+      "last_seen": "2026-12-29T10:33:53.955451+00:00"
     },
     {
       "id": "a3e321490a7d",
@@ -226,7 +226,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:41.123886+00:00",
-      "last_seen": "2026-12-29T02:10:46.964742+00:00"
+      "last_seen": "2026-12-29T10:28:22.143596+00:00"
     },
     {
       "id": "32c0577ba7b0",
@@ -241,7 +241,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:17.434647+00:00",
-      "last_seen": "2026-12-29T02:15:17.207633+00:00"
+      "last_seen": "2026-12-29T10:32:49.800411+00:00"
     },
     {
       "id": "fe56f525dbf7",
@@ -256,7 +256,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:30.261442+00:00",
-      "last_seen": "2026-12-29T02:11:34.937230+00:00"
+      "last_seen": "2026-12-29T10:29:09.362419+00:00"
     },
     {
       "id": "3a28943eac43",
@@ -271,7 +271,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:41.583440+00:00",
-      "last_seen": "2026-12-29T02:16:38.006797+00:00"
+      "last_seen": "2026-12-29T10:34:09.656765+00:00"
     },
     {
       "id": "3f593271fb4b",
@@ -286,7 +286,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-06T05:10:11.780080+00:00",
-      "last_seen": "2026-12-29T02:16:54.114216+00:00"
+      "last_seen": "2026-12-29T10:34:25.466200+00:00"
     },
     {
       "id": "c6a2c2aef1af",
@@ -301,7 +301,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:14.744843+00:00",
-      "last_seen": "2026-12-29T02:17:10.279729+00:00"
+      "last_seen": "2026-12-29T10:34:41.387494+00:00"
     },
     {
       "id": "e9895f4d7976",
@@ -316,7 +316,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:44:58.116829+00:00",
-      "last_seen": "2026-12-29T02:12:06.714370+00:00"
+      "last_seen": "2026-12-29T10:29:40.759948+00:00"
     },
     {
       "id": "518fdda94d62",
@@ -331,7 +331,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:31.615528+00:00",
-      "last_seen": "2026-12-29T02:17:26.432045+00:00"
+      "last_seen": "2026-12-29T10:34:57.328557+00:00"
     },
     {
       "id": "16d45cd034cb",
@@ -346,7 +346,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-27T20:30:22.469719+00:00",
-      "last_seen": "2026-12-29T02:17:50.751236+00:00"
+      "last_seen": "2026-12-29T10:35:18.825672+00:00"
     },
     {
       "id": "b0151e4540ba",
@@ -361,7 +361,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:51.115151+00:00",
-      "last_seen": "2026-12-29T02:15:49.652242+00:00"
+      "last_seen": "2026-12-29T10:33:21.861269+00:00"
     },
     {
       "id": "810cc31ce1ec",
@@ -376,7 +376,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:24.950717+00:00",
-      "last_seen": "2026-12-29T02:10:30.948349+00:00"
+      "last_seen": "2026-12-29T10:28:06.402987+00:00"
     },
     {
       "id": "c9b16f900293",
@@ -391,7 +391,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-04T04:59:30.785119+00:00",
-      "last_seen": "2026-12-29T02:11:02.914791+00:00"
+      "last_seen": "2026-12-29T10:28:37.922208+00:00"
     },
     {
       "id": "da6203343c51",
@@ -406,7 +406,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:33.712547+00:00",
-      "last_seen": "2026-12-29T02:15:33.158000+00:00"
+      "last_seen": "2026-12-29T10:33:05.567767+00:00"
     },
     {
       "id": "f073230a6362",
@@ -421,7 +421,22 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-31T13:23:04.695823+00:00",
-      "last_seen": "2026-12-29T02:13:42.129398+00:00"
+      "last_seen": "2026-12-29T10:31:15.205429+00:00"
+    },
+    {
+      "id": "7e843e4f987f",
+      "brand": "Smartwool",
+      "category": "accessories",
+      "deal_type": "clearance",
+      "description": "Up to 54% off \u2014 Women's Everyday Margarita Crew Socks, Women's Everyday Floral Crew Socks + 61 more",
+      "discount": "Up to 54% off",
+      "code": null,
+      "url": "https://www.smartwool.com/collections/sale",
+      "source_url": "https://www.smartwool.com/collections/sale/products.json?limit=250",
+      "hot": true,
+      "pulse": false,
+      "first_seen": "2026-12-29T02:17:52.506195+00:00",
+      "last_seen": "2026-12-29T10:35:20.375412+00:00"
     },
     {
       "id": "2618feb52e08",
@@ -436,7 +451,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:48.391357+00:00",
-      "last_seen": "2026-12-29T02:17:42.553492+00:00"
+      "last_seen": "2026-12-29T10:35:13.262723+00:00"
     },
     {
       "id": "0791e8704391",
@@ -451,7 +466,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-27T16:00:56.000691+00:00",
-      "last_seen": "2026-12-29T02:18:01.253852+00:00"
+      "last_seen": "2026-12-29T10:35:26.973054+00:00"
     },
     {
       "id": "aaeae822d5a7",
@@ -466,7 +481,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-12T18:43:29.890489+00:00",
-      "last_seen": "2026-12-29T02:16:05.884172+00:00"
+      "last_seen": "2026-12-29T10:33:37.874601+00:00"
     },
     {
       "id": "3a36eecc06f3",
@@ -481,7 +496,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:01.101139+00:00",
-      "last_seen": "2026-12-29T02:15:01.220552+00:00"
+      "last_seen": "2026-12-29T10:32:34.089721+00:00"
     },
     {
       "id": "f7b1e198cbf8",
@@ -496,7 +511,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-09T10:08:13.311855+00:00",
-      "last_seen": "2026-12-29T02:12:22.560881+00:00"
+      "last_seen": "2026-12-29T10:29:56.508828+00:00"
     },
     {
       "id": "5f2c2bd0863c",
@@ -511,7 +526,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-03-26T14:44:37.132967+00:00",
-      "last_seen": "2026-12-29T02:17:59.345518+00:00"
+      "last_seen": "2026-12-29T10:35:25.562317+00:00"
     },
     {
       "id": "618c64b215e6",
@@ -526,22 +541,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-06-25T09:27:46.420200+00:00",
-      "last_seen": "2026-12-29T02:17:49.616119+00:00"
-    },
-    {
-      "id": "9a8d835774a2",
-      "brand": "Jones Snowboards",
-      "category": "snowboard",
-      "deal_type": "active",
-      "description": "Sale \u2014 Men's Flagship Snowboard 2025, Men\u2019s Shastarama Recycled Hoodie 2026 + 3 more",
-      "discount": "Sale",
-      "code": null,
-      "url": "https://www.jonessnowboards.com/collections/sale",
-      "source_url": "https://www.jonessnowboards.com/collections/sale/products.json?limit=250",
-      "hot": false,
-      "pulse": false,
-      "first_seen": "2026-12-10T15:10:54.335495+00:00",
-      "last_seen": "2026-12-29T02:17:43.231842+00:00"
+      "last_seen": "2026-12-29T10:35:18.011327+00:00"
     },
     {
       "id": "afe17df9ca9d",
@@ -556,7 +556,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-27T17:22:14.784377+00:00",
-      "last_seen": "2026-12-29T02:17:43.858383+00:00"
+      "last_seen": "2026-12-29T10:35:14.306220+00:00"
     },
     {
       "id": "aa4657c80004",
@@ -571,7 +571,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-07-09T23:17:59.038363+00:00",
-      "last_seen": "2026-12-29T02:17:58.042086+00:00"
+      "last_seen": "2026-12-29T10:35:24.448847+00:00"
     }
   ]
 }
