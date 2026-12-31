@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-31T02:18:17.917477+00:00",
+  "generated_at": "2026-12-31T10:21:15.510432+00:00",
   "deal_count": 38,
   "brands_scanned": 49,
   "deals": [
     {
-      "id": "a7c75512001e",
+      "id": "f992d8a7d7fc",
       "brand": "Dakine",
       "category": "accessories",
       "deal_type": "clearance",
-      "description": "Up to 50% off \u2014 Heli Pro Backpack 24L - Spice, Educated Backpack 30L - Black Onyx + 114 more",
+      "description": "Up to 50% off \u2014 Educated Backpack 30L - Black Onyx, Heli Pro Backpack 24L - Spice + 114 more",
       "discount": "Up to 50% off",
       "code": null,
       "url": "https://www.dakine.com/collections/sale",
       "source_url": "https://www.dakine.com/collections/sale/products.json?limit=250",
       "hot": true,
       "pulse": true,
-      "first_seen": "2026-12-31T02:17:56.294545+00:00",
-      "last_seen": "2026-12-31T02:17:56.294545+00:00"
+      "first_seen": "2026-12-31T10:20:56.437614+00:00",
+      "last_seen": "2026-12-31T10:20:56.437614+00:00"
     },
     {
-      "id": "0b0ae07b8062",
+      "id": "8bd72c587d6f",
       "brand": "Mons Royale",
       "category": "accessories",
       "deal_type": "active",
-      "description": "Sale \u2014 Bella Merino Tank - Rock Leopard / Black | Women's Tank, Escapade Shorts - Dark Olive | Men's Shorts + 3 more",
+      "description": "Sale \u2014 Escapade Shorts - Dark Olive | Men's Shorts, Bella Merino Tank - Rock Leopard / Black | Women's Tank + 3 more",
       "discount": "Sale",
       "code": null,
       "url": "https://www.monsroyale.com/collections/sale",
       "source_url": "https://www.monsroyale.com/collections/sale/products.json?limit=250",
       "hot": false,
       "pulse": true,
-      "first_seen": "2026-12-31T02:18:02.389208+00:00",
-      "last_seen": "2026-12-31T02:18:02.389208+00:00"
+      "first_seen": "2026-12-31T10:21:01.477732+00:00",
+      "last_seen": "2026-12-31T10:21:01.477732+00:00"
     },
     {
       "id": "bfd3f418967f",
@@ -46,7 +46,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:14.027228+00:00",
-      "last_seen": "2026-12-31T02:11:30.093994+00:00"
+      "last_seen": "2026-12-31T10:14:33.286201+00:00"
     },
     {
       "id": "dcaa956866c1",
@@ -61,7 +61,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:08.597028+00:00",
-      "last_seen": "2026-12-31T02:10:26.144891+00:00"
+      "last_seen": "2026-12-31T10:13:29.738284+00:00"
     },
     {
       "id": "1ffb7e64f171",
@@ -76,7 +76,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:46.738483+00:00",
-      "last_seen": "2026-12-31T02:12:02.016963+00:00"
+      "last_seen": "2026-12-31T10:15:04.786268+00:00"
     },
     {
       "id": "fec0c19b045a",
@@ -91,7 +91,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:12.944299+00:00",
-      "last_seen": "2026-12-31T02:14:25.498759+00:00"
+      "last_seen": "2026-12-31T10:17:27.253456+00:00"
     },
     {
       "id": "3b5153e49986",
@@ -106,7 +106,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-08T01:36:09.924724+00:00",
-      "last_seen": "2026-12-31T02:18:15.334148+00:00"
+      "last_seen": "2026-12-31T10:21:13.097852+00:00"
     },
     {
       "id": "cb5a2235cc0d",
@@ -121,7 +121,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:29.148883+00:00",
-      "last_seen": "2026-12-31T02:14:41.395133+00:00"
+      "last_seen": "2026-12-31T10:17:43.018032+00:00"
     },
     {
       "id": "4b1a954b21f4",
@@ -136,7 +136,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:18.302024+00:00",
-      "last_seen": "2026-12-31T02:13:37.315777+00:00"
+      "last_seen": "2026-12-31T10:16:39.596935+00:00"
     },
     {
       "id": "99b45387b311",
@@ -151,7 +151,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:30.143770+00:00",
-      "last_seen": "2026-12-31T02:12:49.731736+00:00"
+      "last_seen": "2026-12-31T10:15:52.152641+00:00"
     },
     {
       "id": "39f3beddde93",
@@ -166,7 +166,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:46.236647+00:00",
-      "last_seen": "2026-12-31T02:13:05.613692+00:00"
+      "last_seen": "2026-12-31T10:16:07.940114+00:00"
     },
     {
       "id": "3d7acab28a86",
@@ -181,7 +181,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:02.292592+00:00",
-      "last_seen": "2026-12-31T02:13:21.479611+00:00"
+      "last_seen": "2026-12-31T10:16:23.804216+00:00"
     },
     {
       "id": "e1c37fd7688c",
@@ -196,7 +196,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:25.288835+00:00",
-      "last_seen": "2026-12-31T02:16:34.018532+00:00"
+      "last_seen": "2026-12-31T10:19:35.114712+00:00"
     },
     {
       "id": "a3e321490a7d",
@@ -211,7 +211,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:41.123886+00:00",
-      "last_seen": "2026-12-31T02:10:58.084053+00:00"
+      "last_seen": "2026-12-31T10:14:01.507553+00:00"
     },
     {
       "id": "32c0577ba7b0",
@@ -226,7 +226,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:17.434647+00:00",
-      "last_seen": "2026-12-31T02:15:29.052338+00:00"
+      "last_seen": "2026-12-31T10:18:30.443854+00:00"
     },
     {
       "id": "fe56f525dbf7",
@@ -241,7 +241,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:30.261442+00:00",
-      "last_seen": "2026-12-31T02:11:45.960603+00:00"
+      "last_seen": "2026-12-31T10:14:49.053622+00:00"
     },
     {
       "id": "3a28943eac43",
@@ -256,7 +256,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:41.583440+00:00",
-      "last_seen": "2026-12-31T02:16:49.887097+00:00"
+      "last_seen": "2026-12-31T10:19:50.939840+00:00"
     },
     {
       "id": "3f593271fb4b",
@@ -271,7 +271,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-06T05:10:11.780080+00:00",
-      "last_seen": "2026-12-31T02:17:05.909878+00:00"
+      "last_seen": "2026-12-31T10:20:06.801323+00:00"
     },
     {
       "id": "c6a2c2aef1af",
@@ -286,7 +286,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:14.744843+00:00",
-      "last_seen": "2026-12-31T02:17:22.030716+00:00"
+      "last_seen": "2026-12-31T10:20:22.601525+00:00"
     },
     {
       "id": "e9895f4d7976",
@@ -301,7 +301,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:44:58.116829+00:00",
-      "last_seen": "2026-12-31T02:12:17.876762+00:00"
+      "last_seen": "2026-12-31T10:15:20.600212+00:00"
     },
     {
       "id": "518fdda94d62",
@@ -316,7 +316,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:31.615528+00:00",
-      "last_seen": "2026-12-31T02:17:38.220036+00:00"
+      "last_seen": "2026-12-31T10:20:38.634282+00:00"
     },
     {
       "id": "08f2d54c2e6a",
@@ -331,7 +331,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-30T21:56:16.715703+00:00",
-      "last_seen": "2026-12-31T02:18:01.681991+00:00"
+      "last_seen": "2026-12-31T10:21:00.789282+00:00"
     },
     {
       "id": "b0151e4540ba",
@@ -346,7 +346,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:51.115151+00:00",
-      "last_seen": "2026-12-31T02:16:01.534526+00:00"
+      "last_seen": "2026-12-31T10:19:02.714847+00:00"
     },
     {
       "id": "810cc31ce1ec",
@@ -361,7 +361,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:24.950717+00:00",
-      "last_seen": "2026-12-31T02:10:42.049977+00:00"
+      "last_seen": "2026-12-31T10:13:45.531910+00:00"
     },
     {
       "id": "c9b16f900293",
@@ -376,7 +376,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-04T04:59:30.785119+00:00",
-      "last_seen": "2026-12-31T02:11:14.077473+00:00"
+      "last_seen": "2026-12-31T10:14:17.390429+00:00"
     },
     {
       "id": "da6203343c51",
@@ -391,7 +391,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:33.712547+00:00",
-      "last_seen": "2026-12-31T02:15:45.024329+00:00"
+      "last_seen": "2026-12-31T10:18:46.315927+00:00"
     },
     {
       "id": "f073230a6362",
@@ -406,7 +406,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-31T13:23:04.695823+00:00",
-      "last_seen": "2026-12-31T02:13:53.307036+00:00"
+      "last_seen": "2026-12-31T10:16:55.470858+00:00"
     },
     {
       "id": "7e843e4f987f",
@@ -421,7 +421,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-29T02:17:52.506195+00:00",
-      "last_seen": "2026-12-31T02:18:03.423899+00:00"
+      "last_seen": "2026-12-31T10:21:02.314280+00:00"
     },
     {
       "id": "2618feb52e08",
@@ -436,7 +436,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:48.391357+00:00",
-      "last_seen": "2026-12-31T02:17:54.260011+00:00"
+      "last_seen": "2026-12-31T10:20:54.727079+00:00"
     },
     {
       "id": "c20c1c710193",
@@ -451,7 +451,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-30T15:54:40.895657+00:00",
-      "last_seen": "2026-12-31T02:18:11.188411+00:00"
+      "last_seen": "2026-12-31T10:21:09.527368+00:00"
     },
     {
       "id": "aaeae822d5a7",
@@ -466,7 +466,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-12T18:43:29.890489+00:00",
-      "last_seen": "2026-12-31T02:16:17.684448+00:00"
+      "last_seen": "2026-12-31T10:19:18.781204+00:00"
     },
     {
       "id": "3a36eecc06f3",
@@ -481,7 +481,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:01.101139+00:00",
-      "last_seen": "2026-12-31T02:15:13.068479+00:00"
+      "last_seen": "2026-12-31T10:18:14.562114+00:00"
     },
     {
       "id": "f7b1e198cbf8",
@@ -496,7 +496,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-09T10:08:13.311855+00:00",
-      "last_seen": "2026-12-31T02:12:33.855476+00:00"
+      "last_seen": "2026-12-31T10:15:36.401536+00:00"
     },
     {
       "id": "5f2c2bd0863c",
@@ -511,7 +511,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-03-26T14:44:37.132967+00:00",
-      "last_seen": "2026-12-31T02:18:09.913240+00:00"
+      "last_seen": "2026-12-31T10:21:07.822828+00:00"
     },
     {
       "id": "618c64b215e6",
@@ -526,7 +526,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-06-25T09:27:46.420200+00:00",
-      "last_seen": "2026-12-31T02:18:00.640308+00:00"
+      "last_seen": "2026-12-31T10:20:59.718420+00:00"
     },
     {
       "id": "803928c370ba",
@@ -541,7 +541,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-12-29T10:35:13.766227+00:00",
-      "last_seen": "2026-12-31T02:17:54.940591+00:00"
+      "last_seen": "2026-12-31T10:20:55.255211+00:00"
     },
     {
       "id": "afe17df9ca9d",
@@ -556,7 +556,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-27T17:22:14.784377+00:00",
-      "last_seen": "2026-12-31T02:17:55.629195+00:00"
+      "last_seen": "2026-12-31T10:20:55.831969+00:00"
     },
     {
       "id": "aa4657c80004",
@@ -571,7 +571,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-07-09T23:17:59.038363+00:00",
-      "last_seen": "2026-12-31T02:18:08.618420+00:00"
+      "last_seen": "2026-12-31T10:21:06.695639+00:00"
     }
   ]
 }
