@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-31T18:32:29.248946+00:00",
+  "generated_at": "2027-01-01T00:07:14.863646+00:00",
   "deal_count": 38,
   "brands_scanned": 49,
   "deals": [
     {
-      "id": "a7c75512001e",
+      "id": "2e48e25bcc85",
       "brand": "Dakine",
       "category": "accessories",
       "deal_type": "clearance",
-      "description": "Up to 50% off \u2014 Heli Pro Backpack 24L - Spice, Educated Backpack 30L - Black Onyx + 113 more",
+      "description": "Up to 50% off \u2014 Kaimana Team 6' X 1/4\" Surf Leash, Heli Pro Backpack 24L - Spice + 113 more",
       "discount": "Up to 50% off",
       "code": null,
       "url": "https://www.dakine.com/collections/sale",
       "source_url": "https://www.dakine.com/collections/sale/products.json?limit=250",
       "hot": true,
       "pulse": true,
-      "first_seen": "2026-12-31T18:32:06.669338+00:00",
-      "last_seen": "2026-12-31T18:32:06.669338+00:00"
+      "first_seen": "2027-01-01T00:06:55.827791+00:00",
+      "last_seen": "2027-01-01T00:06:55.827791+00:00"
     },
     {
-      "id": "235fa622a396",
+      "id": "08f2d54c2e6a",
       "brand": "Outdoor Research",
       "category": "outerwear",
       "deal_type": "clearance",
-      "description": "Up to 60% off \u2014 Men's SuperStrand XT Hoodie, Women's SuperStrand XT Hoodie + 110 more",
+      "description": "Up to 60% off \u2014 Men's SuperStrand XT Hoodie, Women's SuperStrand XT Hoodie + 109 more",
       "discount": "Up to 60% off",
       "code": null,
       "url": "https://www.outdoorresearch.com/collections/sale",
       "source_url": "https://www.outdoorresearch.com/collections/sale/products.json?limit=250",
       "hot": true,
       "pulse": true,
-      "first_seen": "2026-12-31T18:32:11.989614+00:00",
-      "last_seen": "2026-12-31T18:32:11.989614+00:00"
+      "first_seen": "2027-01-01T00:06:59.899374+00:00",
+      "last_seen": "2027-01-01T00:06:59.899374+00:00"
     },
     {
-      "id": "941d3229b2d0",
+      "id": "8069fcdd297c",
       "brand": "Mons Royale",
       "category": "accessories",
       "deal_type": "active",
-      "description": "Sale \u2014 MP Heavyweight Merino T-Shirt - Purple Bolt | Women's T-Shirt, Icon Merino Classic T-Shirt - Dried Sage | Women's T-Shir...",
+      "description": "Sale \u2014 Diversion Merino Wind Vest - Black | Women's Vest, Temple Merino Long Sleeve - Rock Camo / Black | Men's Long Sleeve Top...",
       "discount": "Sale",
       "code": null,
       "url": "https://www.monsroyale.com/collections/sale",
       "source_url": "https://www.monsroyale.com/collections/sale/products.json?limit=250",
       "hot": false,
       "pulse": true,
-      "first_seen": "2026-12-31T18:32:12.832045+00:00",
-      "last_seen": "2026-12-31T18:32:12.832045+00:00"
+      "first_seen": "2027-01-01T00:07:00.573402+00:00",
+      "last_seen": "2027-01-01T00:07:00.573402+00:00"
     },
     {
       "id": "bfd3f418967f",
@@ -61,7 +61,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:14.027228+00:00",
-      "last_seen": "2026-12-31T18:25:39.703937+00:00"
+      "last_seen": "2027-01-01T00:00:32.400107+00:00"
     },
     {
       "id": "dcaa956866c1",
@@ -76,7 +76,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:08.597028+00:00",
-      "last_seen": "2026-12-31T18:24:36.071801+00:00"
+      "last_seen": "2026-12-31T23:59:28.828283+00:00"
     },
     {
       "id": "1ffb7e64f171",
@@ -91,7 +91,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:46.738483+00:00",
-      "last_seen": "2026-12-31T18:26:11.404146+00:00"
+      "last_seen": "2027-01-01T00:01:03.945951+00:00"
     },
     {
       "id": "fec0c19b045a",
@@ -106,7 +106,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:12.944299+00:00",
-      "last_seen": "2026-12-31T18:28:35.042930+00:00"
+      "last_seen": "2027-01-01T00:03:26.496500+00:00"
     },
     {
       "id": "3b5153e49986",
@@ -121,7 +121,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-08T01:36:09.924724+00:00",
-      "last_seen": "2026-12-31T18:32:26.572254+00:00"
+      "last_seen": "2027-01-01T00:07:12.600135+00:00"
     },
     {
       "id": "cb5a2235cc0d",
@@ -136,7 +136,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:03:29.148883+00:00",
-      "last_seen": "2026-12-31T18:28:50.942778+00:00"
+      "last_seen": "2027-01-01T00:03:42.353958+00:00"
     },
     {
       "id": "4b1a954b21f4",
@@ -151,7 +151,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:18.302024+00:00",
-      "last_seen": "2026-12-31T18:27:46.923488+00:00"
+      "last_seen": "2027-01-01T00:02:38.718683+00:00"
     },
     {
       "id": "99b45387b311",
@@ -166,7 +166,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:30.143770+00:00",
-      "last_seen": "2026-12-31T18:26:59.293348+00:00"
+      "last_seen": "2027-01-01T00:01:51.269553+00:00"
     },
     {
       "id": "39f3beddde93",
@@ -181,7 +181,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:45:46.236647+00:00",
-      "last_seen": "2026-12-31T18:27:15.176870+00:00"
+      "last_seen": "2027-01-01T00:02:07.081128+00:00"
     },
     {
       "id": "3d7acab28a86",
@@ -196,7 +196,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:46:02.292592+00:00",
-      "last_seen": "2026-12-31T18:27:31.082090+00:00"
+      "last_seen": "2027-01-01T00:02:22.897904+00:00"
     },
     {
       "id": "e1c37fd7688c",
@@ -211,7 +211,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:25.288835+00:00",
-      "last_seen": "2026-12-31T18:30:43.660945+00:00"
+      "last_seen": "2027-01-01T00:05:34.242149+00:00"
     },
     {
       "id": "a3e321490a7d",
@@ -226,7 +226,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:41.123886+00:00",
-      "last_seen": "2026-12-31T18:25:07.830717+00:00"
+      "last_seen": "2027-01-01T00:00:00.584172+00:00"
     },
     {
       "id": "32c0577ba7b0",
@@ -241,7 +241,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:17.434647+00:00",
-      "last_seen": "2026-12-31T18:29:38.800528+00:00"
+      "last_seen": "2027-01-01T00:04:29.654079+00:00"
     },
     {
       "id": "fe56f525dbf7",
@@ -256,7 +256,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:00:30.261442+00:00",
-      "last_seen": "2026-12-31T18:25:55.549648+00:00"
+      "last_seen": "2027-01-01T00:00:48.164102+00:00"
     },
     {
       "id": "3a28943eac43",
@@ -271,7 +271,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:05:41.583440+00:00",
-      "last_seen": "2026-12-31T18:30:59.634814+00:00"
+      "last_seen": "2027-01-01T00:05:49.996579+00:00"
     },
     {
       "id": "3f593271fb4b",
@@ -286,7 +286,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-06T05:10:11.780080+00:00",
-      "last_seen": "2026-12-31T18:31:15.703996+00:00"
+      "last_seen": "2027-01-01T00:06:05.886715+00:00"
     },
     {
       "id": "c6a2c2aef1af",
@@ -301,7 +301,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:14.744843+00:00",
-      "last_seen": "2026-12-31T18:31:32.067663+00:00"
+      "last_seen": "2027-01-01T00:06:21.915362+00:00"
     },
     {
       "id": "e9895f4d7976",
@@ -316,7 +316,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-02T06:44:58.116829+00:00",
-      "last_seen": "2026-12-31T18:26:27.381863+00:00"
+      "last_seen": "2027-01-01T00:01:19.757006+00:00"
     },
     {
       "id": "518fdda94d62",
@@ -331,7 +331,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:31.615528+00:00",
-      "last_seen": "2026-12-31T18:31:48.215936+00:00"
+      "last_seen": "2027-01-01T00:06:37.974685+00:00"
     },
     {
       "id": "b0151e4540ba",
@@ -346,7 +346,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:51.115151+00:00",
-      "last_seen": "2026-12-31T18:30:11.188393+00:00"
+      "last_seen": "2027-01-01T00:05:01.891652+00:00"
     },
     {
       "id": "810cc31ce1ec",
@@ -361,7 +361,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T21:59:24.950717+00:00",
-      "last_seen": "2026-12-31T18:24:51.907704+00:00"
+      "last_seen": "2026-12-31T23:59:44.593993+00:00"
     },
     {
       "id": "c9b16f900293",
@@ -376,7 +376,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-04T04:59:30.785119+00:00",
-      "last_seen": "2026-12-31T18:25:23.752654+00:00"
+      "last_seen": "2027-01-01T00:00:16.450587+00:00"
     },
     {
       "id": "da6203343c51",
@@ -391,7 +391,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:33.712547+00:00",
-      "last_seen": "2026-12-31T18:29:54.767271+00:00"
+      "last_seen": "2027-01-01T00:04:45.440087+00:00"
     },
     {
       "id": "f073230a6362",
@@ -406,7 +406,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-31T13:23:04.695823+00:00",
-      "last_seen": "2026-12-31T18:28:02.916243+00:00"
+      "last_seen": "2027-01-01T00:02:54.555207+00:00"
     },
     {
       "id": "7e843e4f987f",
@@ -421,7 +421,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-29T02:17:52.506195+00:00",
-      "last_seen": "2026-12-31T18:32:13.874100+00:00"
+      "last_seen": "2027-01-01T00:07:01.477977+00:00"
     },
     {
       "id": "2618feb52e08",
@@ -436,7 +436,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:06:48.391357+00:00",
-      "last_seen": "2026-12-31T18:32:04.509341+00:00"
+      "last_seen": "2027-01-01T00:06:53.986111+00:00"
     },
     {
       "id": "c20c1c710193",
@@ -451,7 +451,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-12-30T15:54:40.895657+00:00",
-      "last_seen": "2026-12-31T18:32:22.330111+00:00"
+      "last_seen": "2027-01-01T00:07:08.575474+00:00"
     },
     {
       "id": "aaeae822d5a7",
@@ -466,7 +466,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-12T18:43:29.890489+00:00",
-      "last_seen": "2026-12-31T18:30:27.407857+00:00"
+      "last_seen": "2027-01-01T00:05:18.008561+00:00"
     },
     {
       "id": "3a36eecc06f3",
@@ -481,7 +481,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-09-24T22:04:01.101139+00:00",
-      "last_seen": "2026-12-31T18:29:22.881027+00:00"
+      "last_seen": "2027-01-01T00:04:13.752167+00:00"
     },
     {
       "id": "f7b1e198cbf8",
@@ -496,7 +496,7 @@
       "hot": true,
       "pulse": false,
       "first_seen": "2026-10-09T10:08:13.311855+00:00",
-      "last_seen": "2026-12-31T18:26:43.322200+00:00"
+      "last_seen": "2027-01-01T00:01:35.514292+00:00"
     },
     {
       "id": "5f2c2bd0863c",
@@ -511,7 +511,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-03-26T14:44:37.132967+00:00",
-      "last_seen": "2026-12-31T18:32:20.772324+00:00"
+      "last_seen": "2027-01-01T00:07:07.082936+00:00"
     },
     {
       "id": "618c64b215e6",
@@ -526,7 +526,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-06-25T09:27:46.420200+00:00",
-      "last_seen": "2026-12-31T18:32:10.953529+00:00"
+      "last_seen": "2027-01-01T00:06:58.916593+00:00"
     },
     {
       "id": "803928c370ba",
@@ -541,7 +541,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-12-29T10:35:13.766227+00:00",
-      "last_seen": "2026-12-31T18:32:05.207029+00:00"
+      "last_seen": "2027-01-01T00:06:54.542267+00:00"
     },
     {
       "id": "afe17df9ca9d",
@@ -556,7 +556,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-11-27T17:22:14.784377+00:00",
-      "last_seen": "2026-12-31T18:32:05.971508+00:00"
+      "last_seen": "2027-01-01T00:06:55.160768+00:00"
     },
     {
       "id": "aa4657c80004",
@@ -571,7 +571,7 @@
       "hot": false,
       "pulse": false,
       "first_seen": "2026-07-09T23:17:59.038363+00:00",
-      "last_seen": "2026-12-31T18:32:19.490295+00:00"
+      "last_seen": "2027-01-01T00:07:05.900889+00:00"
     }
   ]
 }
